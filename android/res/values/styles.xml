@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="App" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <color name="icon_bg">#16324F</color>
+    <color name="card">#F1F4F8</color>
+    <color name="good">#1B7F4B</color>
+    <color name="warn">#A85B00</color>
+    <color name="bad">#B3261E</color>
+</resources>

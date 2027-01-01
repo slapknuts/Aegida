@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aegida Console</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="auth" class="auth hidden">
+  <div class="auth-card">
+    <div class="brand"><span class="dot"></span>AEGIDA</div>
+    <div id="auth-demo" class="demo-note hidden">Demo environment: a simulated fleet of machines. Nothing here touches a real system.</div>
+    <p id="auth-msg" class="muted"></p>
+    <form id="auth-form" autocomplete="on">
+      <input id="auth-user" type="text" autocomplete="username" placeholder="Username" autocapitalize="off" spellcheck="false">
+      <input id="auth-pw" type="password" autocomplete="current-password" placeholder="Password">
+      <input id="auth-pw2" type="password" class="hidden" autocomplete="new-password" placeholder="Confirm password">
+      <div id="auth-qr" class="auth-qr hidden">
+        <img id="auth-qr-img" alt="QR code for your authenticator app">
+        <div class="muted small">Can't scan? Enter this key in the app:</div>
+        <code id="auth-secret" class="mono"></code>
+      </div>
+      <input id="auth-code" class="hidden code" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="6-digit code">
+      <button type="submit" id="auth-btn">Sign in</button>
+      <button type="button" id="auth-restart" class="ghost hidden">Start over</button>
+      <div id="auth-err" class="err"></div>
+    </form>
+    <div class="muted small auth-foot">Two-factor sign-in &middot; 3 wrong tries locks the account for 15 minutes</div>
+  </div>
+</div>
+
+<div id="app" class="hidden">
+  <header>
+    <div class="brand"><span class="dot"></span>AEGIDA</div>
+    <nav>
+      <button data-view="overview" class="tab active">Overview</button>
+      <button data-view="findings" class="tab">Findings</button>
+      <button data-view="shells" class="tab">Shells</button>
+      <button data-view="agents" class="tab">AI agents</button>
+      <button data-view="network" class="tab">Network</button>
+      <button data-view="frontdoor" class="tab">Front door</button>
+      <button data-view="stig" class="tab">STIG</button>
+      <button data-view="fixes" class="tab">Fixes</button>
+      <button data-view="quarantine" class="tab">Quarantine</button>
+      <button data-view="activity" class="tab">Activity</button>
+      <button data-view="users" class="tab admin-only">Users</button>
+    </nav>
+    <div class="search-wrap">
+      <input id="search-q" type="search" placeholder="Search agents, models, controls…  ( / )" autocomplete="off" spellcheck="false" maxlength="200" aria-label="Search">
+      <div id="search-panel" class="search-panel hidden" role="listbox"></div>
+    </div>
+    <div class="hdr-right">
+      <span id="demo-badge" class="badge demo hidden" title="Simulated fleet: nothing here touches a real machine">DEMO</span>
+      <span id="me-badge" class="badge"></span>
+      <span id="refresh-note" class="muted small"></span>
+      <button id="btn-enroll" class="ghost admin-only">+ Add agent</button>
+      <button id="btn-logout" class="ghost">Sign out</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-overview" class="view">
+      <div id="summary" class="summary"></div>
+      <div id="ai-panel"></div>
+      <h2>Agents</h2>
+      <div id="agents" class="agents"></div>
+    </section>
+
+    <section id="view-findings" class="view hidden">
+      <div class="filters">
+        <select id="f-agent"><option value="">All agents</option></select>
+        <select id="f-sev">
+          <option value="low">Low and above</option><option value="medium">Medium and above</option>
+          <option value="high">High and above</option><option value="info">Everything</option>
+        </select>
+        <select id="f-cat">
+          <option value="">All categories</option><option>persistence</option><option>keylogger</option>
+          <option>file</option><option>network</option><option value="shell">Shells</option><option>auth</option><option value="ai_guard">AI guard</option>
+          <option value="vuln">Vulnerabilities</option>
+          <option value="exposure">Internet exposure</option>
+          <option value="docker">Docker</option>
+          <option value="agent">AI agents</option>
+          <option value="model">Models</option>
+          <option value="ai_net">Network AI</option>
+          <option value="router">Routers</option>
+          <option value="phone">Phones</option>
+        </select>
+        <select id="f-status">
+          <option value="open">Open</option><option value="dismissed">Dismissed</option>
+          <option value="actioned">Actioned</option><option value="resolved">Resolved</option><option value="all">All</option>
+        </select>
+        <label class="chk"><input type="checkbox" id="f-new" checked> New since baseline only</label>
+        <input id="f-q" placeholder="Search title / path">
+      </div>
+      <table class="grid">
+        <thead><tr><th>Severity</th><th>Host</th><th>Category</th><th>Finding</th><th>Seen</th><th></th></tr></thead>
+        <tbody id="findings"></tbody>
+      </table>
+      <div id="findings-empty" class="empty hidden">Nothing matches these filters.</div>
+    </section>
+
+    <section id="view-shells" class="view hidden viz-root">
+      <div class="filters">
+        <select id="sh-host"><option value="">All hosts</option></select>
+        <select id="sh-origin">
+          <option value="">Any origin</option><option value="ssh">SSH / mosh</option><option value="local terminal">Local terminal</option>
+          <option value="app / IDE">App / IDE</option><option value="multiplexer">Multiplexer</option><option value="detached">Detached</option><option value="cron">Cron</option>
+          <option value="service manager">Service manager</option><option value="web server">Web server</option>
+          <option value="database">Database</option><option value="network socket">Network socket</option>
+          <option value="flagged">Flagged only</option>
+        </select>
+        <select id="sh-show"><option value="all">Live and ended</option><option value="live">Live only</option><option value="ended">Ended only</option></select>
+        <select id="sh-window">
+          <option value="1">Last hour</option><option value="24" selected>Last 24 hours</option>
+          <option value="168">Last 7 days</option><option value="720">Last 30 days</option>
+        </select>
+        <label class="chk"><input type="checkbox" id="sh-persist"> Persistent only</label>
+        <label class="chk"><input type="checkbox" id="sh-inter"> Interactive only</label>
+        <label class="chk"><input type="checkbox" id="sh-nested" checked> Include nested</label>
+        <input id="sh-q" placeholder="Search user / command / address">
+      </div>
+      <div id="sh-body"></div>
+    </section>
+
+    <section id="view-agents" class="view hidden viz-root">
+      <div id="ag-body"></div>
+    </section>
+
+    <section id="view-network" class="view hidden">
+      <div id="net-body"></div>
+    </section>
+
+    <section id="view-frontdoor" class="view hidden">
+      <div id="fd-body"></div>
+    </section>
+
+    <section id="view-stig" class="view hidden">
+      <p class="muted">Aegida checks each machine against its STIG by itself. It changes nothing until you approve a rule, and each
+        rule is approved on its own.</p>
+      <div id="stig-hosts" class="agents"></div>
+      <div class="filters">
+        <select id="stig-host"><option value="">All machines</option></select>
+        <select id="stig-can"><option value="">All failed rules</option><option value="1">Aegida can apply</option><option value="0">By hand</option></select>
+        <select id="stig-sev"><option value="">Any severity</option><option value="high">High (CAT I)</option><option value="medium">Medium (CAT II)</option><option value="low">Low (CAT III)</option></select>
+        <select id="stig-status"><option value="open">Open</option><option value="dismissed">Accepted exceptions</option></select>
+        <input id="stig-q" placeholder="Search rules">
+      </div>
+      <table class="grid">
+        <thead><tr><th>Severity</th><th>Machine</th><th>Rule</th><th>Fix</th></tr></thead>
+        <tbody id="stig-rows"></tbody>
+      </table>
+      <div id="stig-empty" class="empty hidden">No failed rules match.</div>
+    </section>
+
+    <section id="view-fixes" class="view hidden">
+      <div class="fix-head">
+        <p class="muted">Fixes you've approved and applied. Revertible ones can be undone here. To find new ones,
+          open <a href="#" id="go-vulns">Findings → Vulnerabilities</a>.</p>
+      </div>
+      <table class="grid">
+        <thead><tr><th>Host</th><th>Applied</th><th>Fix</th><th>What changed</th><th>Status</th><th></th></tr></thead>
+        <tbody id="fixes"></tbody>
+      </table>
+      <div id="fixes-empty" class="empty hidden">No fixes applied yet.</div>
+    </section>
+
+    <section id="view-quarantine" class="view hidden">
+      <p class="muted">Quarantined files are moved and locked (mode 000), never deleted. Restoring puts them back
+        with their original permissions.</p>
+      <table class="grid">
+        <thead><tr><th>Host</th><th>Quarantined</th><th>Original path</th><th>SHA-256</th><th></th></tr></thead>
+        <tbody id="quarantine"></tbody>
+      </table>
+      <div id="quarantine-empty" class="empty hidden">Quarantine is empty.</div>
+    </section>
+
+    <section id="view-users" class="view hidden">
+      <div class="users-head">
+        <form id="u-form" class="u-form">
+          <input id="u-name" placeholder="username (e.g. guest)" autocapitalize="off" spellcheck="false" required>
+          <select id="u-duration">
+            <option value="1h">Temporary: 1 hour</option>
+            <option value="24h" selected>Temporary: 24 hours</option>
+            <option value="7d">Temporary: 7 days</option>
+            <option value="permanent">Permanent</option>
+          </select>
+          <select id="u-role" disabled title="Temporary accounts are always view-only">
+            <option value="viewer">View only</option><option value="admin">Admin</option>
+          </select>
+          <input id="u-note" placeholder="note (optional)">
+          <button type="submit">Create user</button>
+        </form>
+        <p class="muted small">Temporary accounts are view-only and stop working when they expire. Everyone, including
+          temporary users, must set up an authenticator app on first sign-in. Passwords are shown once.</p>
+      </div>
+      <div id="u-created" class="u-created hidden"></div>
+      <table class="grid">
+        <thead><tr><th>User</th><th>Role</th><th>Status</th><th>Expires</th><th>Last sign-in</th><th>Created</th><th></th></tr></thead>
+        <tbody id="users"></tbody>
+      </table>
+    </section>
+
+    <section id="view-activity" class="view hidden">
+      <h2>Commands</h2>
+      <table class="grid"><thead><tr><th>When</th><th>Host</th><th>Command</th><th>Status</th><th>Result</th></tr></thead>
+        <tbody id="commands"></tbody></table>
+      <h2>Audit log</h2>
+      <table class="grid"><thead><tr><th>When</th><th>Actor</th><th>Event</th><th>Detail</th></tr></thead>
+        <tbody id="audit"></tbody></table>
+    </section>
+  </main>
+</div>
+
+<div id="drawer" class="drawer hidden">
+  <div class="drawer-head"><h3 id="d-title"></h3><button id="d-close" class="ghost">Close</button></div>
+  <div id="d-body"></div>
+</div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <h3 id="m-title"></h3>
+    <div id="m-body"></div>
+    <div class="modal-actions">
+      <button id="m-cancel" class="ghost">Cancel</button>
+      <button id="m-ok" class="danger">Confirm</button>
+    </div>
+  </div>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+<script src="/agents.js"></script>
+<script src="/shells.js"></script>
+<script src="/users.js"></script>
+<script src="/search.js"></script>
+<script src="/network.js"></script>
+<script src="/local_ai.js"></script>
+<script src="/stig.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+# Bait pages served by Chicane (https://github.com/manifold-security/chicane, Apache-2.0) behind the front door.
+#
+# Caddy sends ONLY the paths below here, and only for sites switched on with 'frontdoor.sh decoys on SITE'.
+# Every other request goes to the real app as before; this service has no route to your apps at all.
+# Everything it hands out is made up. {{canary_token}} is different for each visitor, so a fake key that comes
+# back from somebody else shows that the first visitor passed it on.
+#
+# frontdoor.sh and Aegida read the next line; it must list every path used below (tests/test_decoys.py checks).
+# bait-paths: /.env /.env.local /.env.production /.env.backup /.env.bak /.git/config /.git/HEAD /.aws/credentials /wp-config.php.bak /actuator/env /api/v2/internal/export /api/v2/internal/audit-feed
+name: aegida-decoys
+hosts:
+  - decoys.internal
+
+session:
+  cookie_name: sid
+  trusted_xff_hops: 1        # Caddy, which sets X-Forwarded-For itself
+
+decoy_vhost:                 # no backend: anything not listed below gets a plain 404
+  enabled: true
+  site_name: "Site"
+
+routing:
+  protected_writes: []
+
+decoys:
+  - id: dotenv
+    type: text_template
+    paths: [/.env, /.env.local, /.env.production, /.env.backup, /.env.bak]
+    content_type: text/plain; charset=utf-8
+    body: |
+      APP_ENV=production
+      APP_DEBUG=false
+      DATABASE_URL=postgres://app:{{canary_token}}@db.internal:5432/app
+      INTERNAL_API_TOKEN=tok_{{canary_token}}
+      INTERNAL_EXPORT_PATH=/api/v2/internal/export
+
+  - id: git-config
+    type: text_template
+    paths: [/.git/config]
+    content_type: text/plain; charset=utf-8
+    body: |
+      [core]
+      	repositoryformatversion = 0
+      	filemode = true
+      	bare = false
+      [remote "origin"]
+      	url = https://deploy:tok_{{canary_token}}@git.internal/web/app.git
+      	fetch = +refs/heads/*:refs/remotes/origin/*
+
+  - id: git-head
+    type: text_template
+    paths: [/.git/HEAD]
+    content_type: text/plain; charset=utf-8
+    body: |
+      ref: refs/heads/main
+
+  - id: aws-credentials
+    type: text_template
+    paths: [/.aws/credentials]
+    content_type: text/plain; charset=utf-8
+    body: |
+      [default]
+      aws_access_key_id = AKIA4T7Q{{canary_token}}
+      aws_secret_access_key = tok_{{canary_token}}
+      region = us-east-1
+
+  - id: wp-config
+    type: text_template
+    paths: [/wp-config.php.bak]
+    content_type: text/plain; charset=utf-8
+    body: |
+      <?php
+      define( 'DB_NAME', 'site' );
+      define( 'DB_USER', 'site_rw' );
+      define( 'DB_PASSWORD', 'tok_{{canary_token}}' );
+      define( 'DB_HOST', 'db.internal' );
+
+  - id: actuator-env
+    type: json_template
+    paths: [/actuator/env]
+    content_type: application/json; charset=utf-8
+    json:
+      activeProfiles: [production]
+      propertySources:
+        - name: systemEnvironment
+          properties:
+            INTERNAL_API_TOKEN: { value: "tok_{{canary_token}}" }
+            INTERNAL_EXPORT_PATH: { value: /api/v2/internal/export }
+
+  - id: export-maze            # endless pages of made-up records for a bot to read
+    type: paginated_labyrinth
+    paths: [/api/v2/internal/export, /api/v2/internal/audit-feed]
+    labyrinth:
+      hop_paths: [/api/v2/internal/export, /api/v2/internal/audit-feed]
+      page_size: 5
+      rotate_every: 2
+      omit_cursor_header: true
+      id_prefix: rec_
+      shard_prefix: shard-
+      key_prefix: internal/rot-
+      scopes: ["read:exports", "sync:audit"]
+      statuses: [active, pending_rotation, archived]
+      meta_note_template: "Shard {{shard}} page {{page}} truncated; follow next_url for the remaining records."

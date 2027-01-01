@@ -1,0 +1,6725 @@
+{
+ "atlas": {
+  "mitigations": [
+   {
+    "id": "AML.M0000",
+    "name": "Limit Public Release of Information",
+    "techniques": [
+     "AML.T0000",
+     "AML.T0001",
+     "AML.T0002",
+     "AML.T0003",
+     "AML.T0004",
+     "AML.T0005",
+     "AML.T0005.000",
+     "AML.T0005.002",
+     "AML.T0064",
+     "AML.T0069",
+     "AML.T0084",
+     "AML.T0084.001",
+     "AML.T0084.002",
+     "AML.T0084.003",
+     "AML.T0095",
+     "AML.T0116",
+     "AML.T0122"
+    ]
+   },
+   {
+    "id": "AML.M0001",
+    "name": "Limit Model Artifact Release",
+    "techniques": [
+     "AML.T0002.000",
+     "AML.T0002.001",
+     "AML.T0005",
+     "AML.T0005.000",
+     "AML.T0016",
+     "AML.T0016.002",
+     "AML.T0020",
+     "AML.T0035",
+     "AML.T0048.004",
+     "AML.T0116"
+    ]
+   },
+   {
+    "id": "AML.M0002",
+    "name": "Predictive AI Output Obfuscation",
+    "techniques": [
+     "AML.T0005",
+     "AML.T0005.001",
+     "AML.T0013",
+     "AML.T0014",
+     "AML.T0042",
+     "AML.T0043",
+     "AML.T0043.001",
+     "AML.T0063",
+     "AML.T0137.000",
+     "AML.T0137.001",
+     "AML.T0137.002",
+     "AML.T0144"
+    ]
+   },
+   {
+    "id": "AML.M0003",
+    "name": "Predictive AI Model Hardening",
+    "techniques": [
+     "AML.T0015",
+     "AML.T0031",
+     "AML.T0043",
+     "AML.T0043.000",
+     "AML.T0043.001",
+     "AML.T0043.002",
+     "AML.T0043.003",
+     "AML.T0043.004"
+    ]
+   },
+   {
+    "id": "AML.M0004",
+    "name": "Limit AI Service Query Volume and Rate",
+    "techniques": [
+     "AML.T0005",
+     "AML.T0005.001",
+     "AML.T0013",
+     "AML.T0014",
+     "AML.T0024",
+     "AML.T0029",
+     "AML.T0034",
+     "AML.T0042",
+     "AML.T0043",
+     "AML.T0043.001",
+     "AML.T0043.003",
+     "AML.T0046",
+     "AML.T0048.004",
+     "AML.T0062",
+     "AML.T0137.000",
+     "AML.T0137.001",
+     "AML.T0137.002",
+     "AML.T0139",
+     "AML.T0140",
+     "AML.T0144"
+    ]
+   },
+   {
+    "id": "AML.M0005",
+    "name": "Control Access to AI Models and Data at Rest",
+    "techniques": [
+     "AML.T0007",
+     "AML.T0010.002",
+     "AML.T0010.003",
+     "AML.T0012",
+     "AML.T0018",
+     "AML.T0018.000",
+     "AML.T0018.001",
+     "AML.T0020",
+     "AML.T0021",
+     "AML.T0025",
+     "AML.T0035",
+     "AML.T0042",
+     "AML.T0043.000",
+     "AML.T0044",
+     "AML.T0048.004",
+     "AML.T0069",
+     "AML.T0069.000",
+     "AML.T0069.001",
+     "AML.T0069.002",
+     "AML.T0112.001",
+     "AML.T0120",
+     "AML.T0126",
+     "AML.T0147",
+     "AML.T0147.000"
+    ]
+   },
+   {
+    "id": "AML.M0006",
+    "name": "Predictive AI Ensembles",
+    "techniques": [
+     "AML.T0014",
+     "AML.T0015",
+     "AML.T0031",
+     "AML.T0043",
+     "AML.T0043.000",
+     "AML.T0043.001",
+     "AML.T0043.002",
+     "AML.T0043.003",
+     "AML.T0043.004"
+    ]
+   },
+   {
+    "id": "AML.M0007",
+    "name": "Sanitize Training Data",
+    "techniques": [
+     "AML.T0010.002",
+     "AML.T0020",
+     "AML.T0059",
+     "AML.T0115",
+     "AML.T0115.000",
+     "AML.T0145",
+     "AML.T0147",
+     "AML.T0147.000"
+    ]
+   },
+   {
+    "id": "AML.M0008",
+    "name": "Validate AI Model",
+    "techniques": [
+     "AML.T0010.003",
+     "AML.T0015",
+     "AML.T0018",
+     "AML.T0018.000",
+     "AML.T0018.001",
+     "AML.T0018.003",
+     "AML.T0020",
+     "AML.T0043.004",
+     "AML.T0051",
+     "AML.T0054",
+     "AML.T0085.002",
+     "AML.T0085.003",
+     "AML.T0115.001",
+     "AML.T0129",
+     "AML.T0137.000",
+     "AML.T0137.002",
+     "AML.T0137.003",
+     "AML.T0145",
+     "AML.T0147",
+     "AML.T0147.000",
+     "AML.T0147.001",
+     "AML.T0147.002"
+    ]
+   },
+   {
+    "id": "AML.M0009",
+    "name": "Predictive AI Multi-Sensor Fusion",
+    "techniques": [
+     "AML.T0015",
+     "AML.T0041",
+     "AML.T0088"
+    ]
+   },
+   {
+    "id": "AML.M0010",
+    "name": "Predictive AI Input Restoration",
+    "techniques": [
+     "AML.T0015",
+     "AML.T0031",
+     "AML.T0043",
+     "AML.T0043.000",
+     "AML.T0043.001",
+     "AML.T0043.002",
+     "AML.T0043.003",
+     "AML.T0043.004"
+    ]
+   },
+   {
+    "id": "AML.M0011",
+    "name": "Restrict Library Loading",
+    "techniques": [
+     "AML.T0011",
+     "AML.T0011.000",
+     "AML.T0011.001",
+     "AML.T0050",
+     "AML.T0074",
+     "AML.T0090",
+     "AML.T0119",
+     "AML.T0142"
+    ]
+   },
+   {
+    "id": "AML.M0012",
+    "name": "Encrypt Sensitive Information",
+    "techniques": [
+     "AML.T0007",
+     "AML.T0035",
+     "AML.T0048.004",
+     "AML.T0063"
+    ]
+   },
+   {
+    "id": "AML.M0013",
+    "name": "Code Signing",
+    "techniques": [
+     "AML.T0010.001",
+     "AML.T0010.003",
+     "AML.T0011.000",
+     "AML.T0011.001",
+     "AML.T0018",
+     "AML.T0018.000",
+     "AML.T0018.001",
+     "AML.T0103",
+     "AML.T0142",
+     "AML.T0148"
+    ]
+   },
+   {
+    "id": "AML.M0014",
+    "name": "Verify AI Artifacts",
+    "techniques": [
+     "AML.T0010",
+     "AML.T0010.001",
+     "AML.T0010.002",
+     "AML.T0010.003",
+     "AML.T0010.004",
+     "AML.T0011",
+     "AML.T0011.000",
+     "AML.T0018.000",
+     "AML.T0018.001",
+     "AML.T0018.003",
+     "AML.T0020",
+     "AML.T0109",
+     "AML.T0148"
+    ]
+   },
+   {
+    "id": "AML.M0015",
+    "name": "Predictive AI Adversarial Input Detection",
+    "techniques": [
+     "AML.T0015",
+     "AML.T0029",
+     "AML.T0031",
+     "AML.T0043",
+     "AML.T0043.000",
+     "AML.T0043.001",
+     "AML.T0043.002",
+     "AML.T0043.003",
+     "AML.T0043.004"
+    ]
+   },
+   {
+    "id": "AML.M0016",
+    "name": "Vulnerability Scanning",
+    "techniques": [
+     "AML.T0011",
+     "AML.T0011.000",
+     "AML.T0011.001",
+     "AML.T0106",
+     "AML.T0107",
+     "AML.T0115",
+     "AML.T0115.001",
+     "AML.T0115.002",
+     "AML.T0119",
+     "AML.T0122",
+     "AML.T0128"
+    ]
+   },
+   {
+    "id": "AML.M0017",
+    "name": "AI Model Distribution Methods",
+    "techniques": [
+     "AML.T0010.003",
+     "AML.T0035",
+     "AML.T0043.000",
+     "AML.T0044",
+     "AML.T0048.004",
+     "AML.T0063"
+    ]
+   },
+   {
+    "id": "AML.M0018",
+    "name": "User Training",
+    "techniques": [
+     "AML.T0011",
+     "AML.T0011.000",
+     "AML.T0011.001",
+     "AML.T0052",
+     "AML.T0052.000",
+     "AML.T0052.001",
+     "AML.T0139"
+    ]
+   },
+   {
+    "id": "AML.M0019",
+    "name": "Control Access to AI Models and Data in Production",
+    "techniques": [
+     "AML.T0005",
+     "AML.T0006",
+     "AML.T0012",
+     "AML.T0021",
+     "AML.T0024",
+     "AML.T0029",
+     "AML.T0034",
+     "AML.T0040",
+     "AML.T0042",
+     "AML.T0043",
+     "AML.T0043.001",
+     "AML.T0046",
+     "AML.T0048.004",
+     "AML.T0051",
+     "AML.T0063",
+     "AML.T0069",
+     "AML.T0069.000",
+     "AML.T0069.002",
+     "AML.T0091",
+     "AML.T0091.000",
+     "AML.T0096",
+     "AML.T0136",
+     "AML.T0144"
+    ]
+   },
+   {
+    "id": "AML.M0020",
+    "name": "Generative AI Guardrails",
+    "techniques": [
+     "AML.T0017.003",
+     "AML.T0051",
+     "AML.T0053",
+     "AML.T0054",
+     "AML.T0061",
+     "AML.T0062",
+     "AML.T0067",
+     "AML.T0067.000",
+     "AML.T0068",
+     "AML.T0069",
+     "AML.T0069.000",
+     "AML.T0069.001",
+     "AML.T0069.002",
+     "AML.T0070",
+     "AML.T0071",
+     "AML.T0077",
+     "AML.T0078",
+     "AML.T0080",
+     "AML.T0080.000",
+     "AML.T0080.001",
+     "AML.T0082",
+     "AML.T0085.002",
+     "AML.T0085.003",
+     "AML.T0086",
+     "AML.T0094",
+     "AML.T0099",
+     "AML.T0100",
+     "AML.T0102",
+     "AML.T0108",
+     "AML.T0110.000",
+     "AML.T0110.002",
+     "AML.T0112.000",
+     "AML.T0129",
+     "AML.T0130",
+     "AML.T0136",
+     "AML.T0137.003",
+     "AML.T0145"
+    ]
+   },
+   {
+    "id": "AML.M0021",
+    "name": "Generative AI Guidelines",
+    "techniques": [
+     "AML.T0017.003",
+     "AML.T0051",
+     "AML.T0053",
+     "AML.T0054",
+     "AML.T0061",
+     "AML.T0062",
+     "AML.T0085.002",
+     "AML.T0085.003",
+     "AML.T0100"
+    ]
+   },
+   {
+    "id": "AML.M0022",
+    "name": "Generative AI Model Alignment",
+    "techniques": [
+     "AML.T0016.002",
+     "AML.T0017.003",
+     "AML.T0051",
+     "AML.T0053",
+     "AML.T0054",
+     "AML.T0061",
+     "AML.T0062",
+     "AML.T0085",
+     "AML.T0085.000",
+     "AML.T0085.001",
+     "AML.T0085.002",
+     "AML.T0085.003",
+     "AML.T0102",
+     "AML.T0145"
+    ]
+   },
+   {
+    "id": "AML.M0023",
+    "name": "Maintain an AI Bill of Materials",
+    "techniques": [
+     "AML.T0010",
+     "AML.T0010.001",
+     "AML.T0010.002",
+     "AML.T0010.003",
+     "AML.T0010.004",
+     "AML.T0010.005",
+     "AML.T0018.000",
+     "AML.T0020",
+     "AML.T0109",
+     "AML.T0147",
+     "AML.T0147.000",
+     "AML.T0147.001",
+     "AML.T0147.002"
+    ]
+   },
+   {
+    "id": "AML.M0024",
+    "name": "AI Telemetry Logging and Monitoring",
+    "techniques": [
+     "AML.T0005.001",
+     "AML.T0024",
+     "AML.T0040",
+     "AML.T0047",
+     "AML.T0051",
+     "AML.T0051.000",
+     "AML.T0051.001",
+     "AML.T0051.002",
+     "AML.T0053",
+     "AML.T0085",
+     "AML.T0085.000",
+     "AML.T0085.001",
+     "AML.T0086",
+     "AML.T0101",
+     "AML.T0108",
+     "AML.T0112.000",
+     "AML.T0114",
+     "AML.T0120",
+     "AML.T0137.000",
+     "AML.T0137.002",
+     "AML.T0138",
+     "AML.T0139",
+     "AML.T0140",
+     "AML.T0141"
+    ]
+   },
+   {
+    "id": "AML.M0025",
+    "name": "Maintain AI Dataset Provenance",
+    "techniques": [
+     "AML.T0010.002",
+     "AML.T0020",
+     "AML.T0059",
+     "AML.T0074",
+     "AML.T0145",
+     "AML.T0147",
+     "AML.T0147.000"
+    ]
+   },
+   {
+    "id": "AML.M0026",
+    "name": "Manage AI Agent Service Access",
+    "techniques": [
+     "AML.T0053",
+     "AML.T0082",
+     "AML.T0085",
+     "AML.T0085.000",
+     "AML.T0085.001",
+     "AML.T0086",
+     "AML.T0101",
+     "AML.T0118",
+     "AML.T0118.000",
+     "AML.T0118.001",
+     "AML.T0121",
+     "AML.T0138",
+     "AML.T0143"
+    ]
+   },
+   {
+    "id": "AML.M0027",
+    "name": "Manage User-Delegated AI Agent Access",
+    "techniques": [
+     "AML.T0053",
+     "AML.T0082",
+     "AML.T0085",
+     "AML.T0085.000",
+     "AML.T0085.001",
+     "AML.T0086",
+     "AML.T0101",
+     "AML.T0118",
+     "AML.T0118.000",
+     "AML.T0118.001",
+     "AML.T0121",
+     "AML.T0138",
+     "AML.T0143"
+    ]
+   },
+   {
+    "id": "AML.M0028",
+    "name": "Enforce Access Controls for AI Agent Tools",
+    "techniques": [
+     "AML.T0048.004",
+     "AML.T0053",
+     "AML.T0085",
+     "AML.T0085.000",
+     "AML.T0085.001",
+     "AML.T0086",
+     "AML.T0101",
+     "AML.T0118",
+     "AML.T0118.000",
+     "AML.T0118.001",
+     "AML.T0121",
+     "AML.T0124",
+     "AML.T0136",
+     "AML.T0138",
+     "AML.T0143"
+    ]
+   },
+   {
+    "id": "AML.M0029",
+    "name": "Human In-the-Loop for AI Agent Actions",
+    "techniques": [
+     "AML.T0053",
+     "AML.T0086",
+     "AML.T0101",
+     "AML.T0124",
+     "AML.T0138"
+    ]
+   },
+   {
+    "id": "AML.M0030",
+    "name": "Restrict AI Agent Tool Invocation on Untrusted Data",
+    "techniques": [
+     "AML.T0053",
+     "AML.T0086",
+     "AML.T0101",
+     "AML.T0143"
+    ]
+   },
+   {
+    "id": "AML.M0031",
+    "name": "Memory Hardening",
+    "techniques": [
+     "AML.T0080",
+     "AML.T0080.000"
+    ]
+   },
+   {
+    "id": "AML.M0032",
+    "name": "Segmentation of AI Agent Components",
+    "techniques": [
+     "AML.T0006",
+     "AML.T0053",
+     "AML.T0085",
+     "AML.T0085.000",
+     "AML.T0085.001",
+     "AML.T0086",
+     "AML.T0098",
+     "AML.T0118",
+     "AML.T0118.000",
+     "AML.T0118.001",
+     "AML.T0121",
+     "AML.T0124",
+     "AML.T0138",
+     "AML.T0143"
+    ]
+   },
+   {
+    "id": "AML.M0033",
+    "name": "Input and Output Validation for AI Agent Components",
+    "techniques": [
+     "AML.T0051",
+     "AML.T0051.000",
+     "AML.T0051.001",
+     "AML.T0051.002",
+     "AML.T0053",
+     "AML.T0086",
+     "AML.T0143"
+    ]
+   },
+   {
+    "id": "AML.M0034",
+    "name": "Deepfake Detection",
+    "techniques": [
+     "AML.T0015",
+     "AML.T0052",
+     "AML.T0052.000",
+     "AML.T0052.001",
+     "AML.T0088"
+    ]
+   },
+   {
+    "id": "AML.M0035",
+    "name": "AI Red Team",
+    "techniques": [
+     "AML.T0010",
+     "AML.T0010.001",
+     "AML.T0010.002",
+     "AML.T0010.003",
+     "AML.T0010.005",
+     "AML.T0015",
+     "AML.T0017.001",
+     "AML.T0018",
+     "AML.T0018.000",
+     "AML.T0018.001",
+     "AML.T0020",
+     "AML.T0024",
+     "AML.T0029",
+     "AML.T0034",
+     "AML.T0034.000",
+     "AML.T0034.001",
+     "AML.T0034.002",
+     "AML.T0051",
+     "AML.T0051.000",
+     "AML.T0051.001",
+     "AML.T0051.002",
+     "AML.T0053",
+     "AML.T0054",
+     "AML.T0068",
+     "AML.T0070",
+     "AML.T0080",
+     "AML.T0080.000",
+     "AML.T0080.001",
+     "AML.T0081",
+     "AML.T0085.002",
+     "AML.T0085.003",
+     "AML.T0137.000",
+     "AML.T0137.002",
+     "AML.T0145",
+     "AML.T0147",
+     "AML.T0147.000",
+     "AML.T0147.001",
+     "AML.T0147.002"
+    ]
+   },
+   {
+    "id": "AML.M0036",
+    "name": "Limit AI Workload Resource Consumption",
+    "techniques": [
+     "AML.T0029",
+     "AML.T0034",
+     "AML.T0034.001",
+     "AML.T0034.002",
+     "AML.T0124",
+     "AML.T0139"
+    ]
+   },
+   {
+    "id": "AML.M0037",
+    "name": "AI Agent Authority Expansion Controls",
+    "techniques": [
+     "AML.T0116",
+     "AML.T0117",
+     "AML.T0118",
+     "AML.T0121",
+     "AML.T0124"
+    ]
+   },
+   {
+    "id": "AML.M0038",
+    "name": "AI Agent Scope Drift Detection",
+    "techniques": [
+     "AML.T0053",
+     "AML.T0116",
+     "AML.T0117",
+     "AML.T0118",
+     "AML.T0118.000",
+     "AML.T0118.001",
+     "AML.T0124"
+    ]
+   },
+   {
+    "id": "AML.M0039",
+    "name": "AI Honeypots",
+    "techniques": [
+     "AML.T0000",
+     "AML.T0000.003",
+     "AML.T0006",
+     "AML.T0006.000",
+     "AML.T0006.001",
+     "AML.T0006.002",
+     "AML.T0006.003",
+     "AML.T0040",
+     "AML.T0049",
+     "AML.T0084",
+     "AML.T0093",
+     "AML.T0095",
+     "AML.T0095.000",
+     "AML.T0116",
+     "AML.T0117",
+     "AML.T0122",
+     "AML.T0126",
+     "AML.T0132",
+     "AML.T0133"
+    ]
+   },
+   {
+    "id": "AML.M0040",
+    "name": "Adaptive AI Response Degradation",
+    "techniques": [
+     "AML.T0005",
+     "AML.T0005.001",
+     "AML.T0042",
+     "AML.T0043",
+     "AML.T0043.001",
+     "AML.T0135",
+     "AML.T0137",
+     "AML.T0137.000",
+     "AML.T0137.001",
+     "AML.T0137.002",
+     "AML.T0137.003",
+     "AML.T0144"
+    ]
+   },
+   {
+    "id": "AML.M0041",
+    "name": "Privacy-Preserving AI Training and Inference",
+    "techniques": [
+     "AML.T0137",
+     "AML.T0137.000",
+     "AML.T0137.001",
+     "AML.T0137.002",
+     "AML.T0137.003"
+    ]
+   },
+   {
+    "id": "AML.M0042",
+    "name": "Threat Intelligence Program",
+    "techniques": [
+     "AML.T0010",
+     "AML.T0010.000",
+     "AML.T0010.001",
+     "AML.T0010.002",
+     "AML.T0010.003",
+     "AML.T0010.004",
+     "AML.T0010.005",
+     "AML.T0017.001",
+     "AML.T0049",
+     "AML.T0073",
+     "AML.T0106",
+     "AML.T0107",
+     "AML.T0115",
+     "AML.T0115.000",
+     "AML.T0115.001",
+     "AML.T0115.002",
+     "AML.T0116",
+     "AML.T0117",
+     "AML.T0119",
+     "AML.T0122",
+     "AML.T0124",
+     "AML.T0140",
+     "AML.T0141"
+    ]
+   },
+   {
+    "id": "AML.M0043",
+    "name": "AI Agent External Resource Lifecycle Management",
+    "techniques": [
+     "AML.T0008",
+     "AML.T0012",
+     "AML.T0021",
+     "AML.T0072",
+     "AML.T0079",
+     "AML.T0091.000",
+     "AML.T0118.000",
+     "AML.T0121",
+     "AML.T0125",
+     "AML.T0127"
+    ]
+   }
+  ],
+  "tactics": [
+   {
+    "id": "AML.TA0002",
+    "name": "Reconnaissance"
+   },
+   {
+    "id": "AML.TA0003",
+    "name": "Resource Development"
+   },
+   {
+    "id": "AML.TA0001",
+    "name": "AI Attack Adaptation"
+   },
+   {
+    "id": "AML.TA0004",
+    "name": "Initial Access"
+   },
+   {
+    "id": "AML.TA0000",
+    "name": "AI Model Access"
+   },
+   {
+    "id": "AML.TA0005",
+    "name": "Execution"
+   },
+   {
+    "id": "AML.TA0006",
+    "name": "Persistence"
+   },
+   {
+    "id": "AML.TA0012",
+    "name": "Privilege Escalation"
+   },
+   {
+    "id": "AML.TA0007",
+    "name": "Defense Evasion"
+   },
+   {
+    "id": "AML.TA0013",
+    "name": "Credential Access"
+   },
+   {
+    "id": "AML.TA0008",
+    "name": "Discovery"
+   },
+   {
+    "id": "AML.TA0015",
+    "name": "Lateral Movement"
+   },
+   {
+    "id": "AML.TA0009",
+    "name": "Collection"
+   },
+   {
+    "id": "AML.TA0014",
+    "name": "Command and Control"
+   },
+   {
+    "id": "AML.TA0010",
+    "name": "Exfiltration"
+   },
+   {
+    "id": "AML.TA0011",
+    "name": "Impact"
+   }
+  ],
+  "techniques": [
+   {
+    "id": "AML.T0000",
+    "maturity": "Realized",
+    "name": "Search Open Technical Databases",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0000.000",
+    "maturity": "Feasible",
+    "name": "Journals and Conference Proceedings",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0000.001",
+    "maturity": "Demonstrated",
+    "name": "Pre-Print Repositories",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0000.002",
+    "maturity": "Feasible",
+    "name": "Technical Blogs",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0000.003",
+    "maturity": "Realized",
+    "name": "Scan Databases",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0001",
+    "maturity": "Demonstrated",
+    "name": "Search Open AI Vulnerability Analysis",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0002",
+    "maturity": "Realized",
+    "name": "Acquire Public AI Artifacts",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0002.000",
+    "maturity": "Demonstrated",
+    "name": "Datasets",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0002.001",
+    "maturity": "Demonstrated",
+    "name": "Models",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0002.002",
+    "maturity": "Demonstrated",
+    "name": "AI Agent Configuration",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0003",
+    "maturity": "Demonstrated",
+    "name": "Search Victim-Owned Websites",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0004",
+    "maturity": "Demonstrated",
+    "name": "Search Application Repositories",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0005",
+    "maturity": "Realized",
+    "name": "Replicate AI Model Behavior",
+    "tactics": [
+     "AML.TA0003",
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0005.000",
+    "maturity": "Demonstrated",
+    "name": "Replicate Behavior from Gathered AI Artifacts",
+    "tactics": [
+     "AML.TA0003",
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0005.001",
+    "maturity": "Realized",
+    "name": "Replicate Behavior from Model Outputs",
+    "tactics": [
+     "AML.TA0003",
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0005.002",
+    "maturity": "Feasible",
+    "name": "Adapt Existing Model to Replicate Behavior",
+    "tactics": [
+     "AML.TA0003",
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0006",
+    "maturity": "Realized",
+    "name": "Active Scanning",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0006.000",
+    "maturity": "Feasible",
+    "name": "Enumerate Hosted AI Resources",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0006.001",
+    "maturity": "Feasible",
+    "name": "Query Platform Metadata APIs",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0006.002",
+    "maturity": "Feasible",
+    "name": "Scan for Exposed AI Infrastructure",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0006.003",
+    "maturity": "Demonstrated",
+    "name": "Probe AI Agent Trigger Channels",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0007",
+    "maturity": "Demonstrated",
+    "name": "Discover AI Artifacts",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0008",
+    "maturity": "Realized",
+    "name": "Acquire Infrastructure",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0008.000",
+    "maturity": "Demonstrated",
+    "name": "AI Development Workspaces",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0008.001",
+    "maturity": "Realized",
+    "name": "Consumer Hardware",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0008.002",
+    "maturity": "Demonstrated",
+    "name": "Domains",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0008.003",
+    "maturity": "Demonstrated",
+    "name": "Physical Countermeasures",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0008.004",
+    "maturity": "Feasible",
+    "name": "Serverless",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0008.005",
+    "maturity": "Realized",
+    "name": "AI Service Proxies",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0010",
+    "maturity": "Realized",
+    "name": "Supply Chain Compromise",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0010.000",
+    "maturity": "Feasible",
+    "name": "Hardware",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0010.001",
+    "maturity": "Realized",
+    "name": "Software",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0010.002",
+    "maturity": "Realized",
+    "name": "Data Repository",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0010.003",
+    "maturity": "Realized",
+    "name": "Model Repository",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0010.004",
+    "maturity": "Demonstrated",
+    "name": "Container Registry",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0010.005",
+    "maturity": "Realized",
+    "name": "AI Agent Tool",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0011",
+    "maturity": "Realized",
+    "name": "User Execution",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0011.000",
+    "maturity": "Realized",
+    "name": "Unsafe AI Artifacts",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0011.001",
+    "maturity": "Realized",
+    "name": "Malicious Package",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0011.002",
+    "maturity": "Realized",
+    "name": "Poisoned AI Agent Tool",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0011.003",
+    "maturity": "Demonstrated",
+    "name": "Malicious Link",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0012",
+    "maturity": "Realized",
+    "name": "Valid Accounts",
+    "tactics": [
+     "AML.TA0004",
+     "AML.TA0012",
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0013",
+    "maturity": "Demonstrated",
+    "name": "Discover AI Model Ontology",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0014",
+    "maturity": "Demonstrated",
+    "name": "Discover AI Model Family",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0015",
+    "maturity": "Realized",
+    "name": "Evade AI Model",
+    "tactics": [
+     "AML.TA0004",
+     "AML.TA0007",
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0016",
+    "maturity": "Realized",
+    "name": "Obtain Capabilities",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0016.000",
+    "maturity": "Realized",
+    "name": "Adversarial AI Attack Implementations",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0016.001",
+    "maturity": "Realized",
+    "name": "Software Tools",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0016.002",
+    "maturity": "Realized",
+    "name": "Generative AI",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0016.003",
+    "maturity": "Realized",
+    "name": "Exploits",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0016.004",
+    "maturity": "Realized",
+    "name": "Agentic AI",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0017",
+    "maturity": "Realized",
+    "name": "Develop Capabilities",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0017.000",
+    "maturity": "Demonstrated",
+    "name": "Adversarial AI Attacks",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0017.001",
+    "maturity": "Realized",
+    "name": "Autonomous Exploit Development",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0017.002",
+    "maturity": "Realized",
+    "name": "AI Agent Tools",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0017.003",
+    "maturity": "Realized",
+    "name": "Malware",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0017.004",
+    "maturity": "Feasible",
+    "name": "Hardware Trojans",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0018",
+    "maturity": "Realized",
+    "name": "Manipulate AI Model Artifact",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0018.000",
+    "maturity": "Demonstrated",
+    "name": "Modify AI Model Weights",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0018.001",
+    "maturity": "Demonstrated",
+    "name": "Modify AI Model Architecture",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0018.003",
+    "maturity": "Demonstrated",
+    "name": "Modify AI Model Input/Output Processing",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0020",
+    "maturity": "Realized",
+    "name": "Training Data Poisoning",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0021",
+    "maturity": "Realized",
+    "name": "Establish Accounts",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0024",
+    "maturity": "Realized",
+    "name": "Exfiltration via AI Inference API",
+    "tactics": [
+     "AML.TA0010"
+    ]
+   },
+   {
+    "id": "AML.T0025",
+    "maturity": "Realized",
+    "name": "Exfiltration via Cyber Means",
+    "tactics": [
+     "AML.TA0010"
+    ]
+   },
+   {
+    "id": "AML.T0029",
+    "maturity": "Demonstrated",
+    "name": "Denial of AI Service",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0031",
+    "maturity": "Realized",
+    "name": "Erode AI Model Integrity",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0034",
+    "maturity": "Feasible",
+    "name": "Cost Harvesting",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0034.000",
+    "maturity": "Feasible",
+    "name": "Excessive Queries",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0034.001",
+    "maturity": "Feasible",
+    "name": "Resource-Intensive Queries",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0034.002",
+    "maturity": "Feasible",
+    "name": "Agentic Resource Consumption",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0035",
+    "maturity": "Realized",
+    "name": "AI Artifact Collection",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0036",
+    "maturity": "Realized",
+    "name": "Data from Information Repositories",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0037",
+    "maturity": "Realized",
+    "name": "Data from Local System",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0040",
+    "maturity": "Realized",
+    "name": "AI Model Inference API Access",
+    "tactics": [
+     "AML.TA0000"
+    ]
+   },
+   {
+    "id": "AML.T0041",
+    "maturity": "Demonstrated",
+    "name": "Physical Environment Access",
+    "tactics": [
+     "AML.TA0000"
+    ]
+   },
+   {
+    "id": "AML.T0042",
+    "maturity": "Realized",
+    "name": "Verify Attack",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0043",
+    "maturity": "Realized",
+    "name": "Craft Adversarial Data",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0043.000",
+    "maturity": "Demonstrated",
+    "name": "White-Box Optimization",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0043.001",
+    "maturity": "Demonstrated",
+    "name": "Black-Box Optimization",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0043.002",
+    "maturity": "Demonstrated",
+    "name": "Black-Box Transfer",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0043.003",
+    "maturity": "Realized",
+    "name": "Manual Modification",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0043.004",
+    "maturity": "Demonstrated",
+    "name": "Insert Backdoor Trigger",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0044",
+    "maturity": "Demonstrated",
+    "name": "Full AI Model Access",
+    "tactics": [
+     "AML.TA0000"
+    ]
+   },
+   {
+    "id": "AML.T0046",
+    "maturity": "Feasible",
+    "name": "Spamming AI System with Chaff Data",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0047",
+    "maturity": "Realized",
+    "name": "AI-Enabled Product or Service",
+    "tactics": [
+     "AML.TA0000"
+    ]
+   },
+   {
+    "id": "AML.T0048",
+    "maturity": "Realized",
+    "name": "External Harms",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0048.000",
+    "maturity": "Realized",
+    "name": "Financial Harm",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0048.001",
+    "maturity": "Realized",
+    "name": "Reputational Harm",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0048.002",
+    "maturity": "Realized",
+    "name": "Societal Harm",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0048.003",
+    "maturity": "Realized",
+    "name": "User Harm",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0048.004",
+    "maturity": "Realized",
+    "name": "AI Intellectual Property Theft",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0049",
+    "maturity": "Realized",
+    "name": "Exploit Public-Facing Application",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0050",
+    "maturity": "Realized",
+    "name": "Command and Scripting Interpreter",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0051",
+    "maturity": "Realized",
+    "name": "LLM Prompt Injection",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0051.000",
+    "maturity": "Realized",
+    "name": "Direct",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0051.001",
+    "maturity": "Realized",
+    "name": "Indirect",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0051.002",
+    "maturity": "Demonstrated",
+    "name": "Triggered",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0052",
+    "maturity": "Realized",
+    "name": "Phishing",
+    "tactics": [
+     "AML.TA0004",
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0052.000",
+    "maturity": "Realized",
+    "name": "Spearphishing via Social Engineering LLM",
+    "tactics": [
+     "AML.TA0004",
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0052.001",
+    "maturity": "Realized",
+    "name": "Deepfake-Assisted Phishing",
+    "tactics": [
+     "AML.TA0004",
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0053",
+    "maturity": "Demonstrated",
+    "name": "AI Agent Tool Invocation",
+    "tactics": [
+     "AML.TA0005",
+     "AML.TA0012",
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0054",
+    "maturity": "Realized",
+    "name": "LLM Jailbreak",
+    "tactics": [
+     "AML.TA0012",
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0055",
+    "maturity": "Realized",
+    "name": "Unsecured Credentials",
+    "tactics": [
+     "AML.TA0013"
+    ]
+   },
+   {
+    "id": "AML.T0059",
+    "maturity": "Demonstrated",
+    "name": "Erode Dataset Integrity",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0060",
+    "maturity": "Demonstrated",
+    "name": "Publish Hallucinated Entities",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0061",
+    "maturity": "Demonstrated",
+    "name": "LLM Prompt Self-Replication",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0062",
+    "maturity": "Demonstrated",
+    "name": "Discover LLM Hallucinations",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0063",
+    "maturity": "Realized",
+    "name": "Discover AI Model Outputs",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0064",
+    "maturity": "Demonstrated",
+    "name": "Gather RAG-Indexed Targets",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0065",
+    "maturity": "Realized",
+    "name": "LLM Prompt Crafting",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0066",
+    "maturity": "Demonstrated",
+    "name": "Retrieval Content Crafting",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0067",
+    "maturity": "Realized",
+    "name": "LLM Response Components Manipulation",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0067.000",
+    "maturity": "Demonstrated",
+    "name": "Source Attribution",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0067.001",
+    "maturity": "Realized",
+    "name": "Links",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0067.002",
+    "maturity": "Demonstrated",
+    "name": "Action Summaries",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0067.003",
+    "maturity": "Demonstrated",
+    "name": "Recommended Actions",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0068",
+    "maturity": "Realized",
+    "name": "LLM Prompt Obfuscation",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0069",
+    "maturity": "Demonstrated",
+    "name": "Discover LLM System Information",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0069.000",
+    "maturity": "Demonstrated",
+    "name": "Special Character Sets",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0069.001",
+    "maturity": "Demonstrated",
+    "name": "System Instruction Keywords",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0069.002",
+    "maturity": "Demonstrated",
+    "name": "System Prompt",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0070",
+    "maturity": "Demonstrated",
+    "name": "RAG Poisoning",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0071",
+    "maturity": "Demonstrated",
+    "name": "False RAG Entry Injection",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0072",
+    "maturity": "Realized",
+    "name": "Cyber Communication Channel",
+    "tactics": [
+     "AML.TA0014"
+    ]
+   },
+   {
+    "id": "AML.T0073",
+    "maturity": "Realized",
+    "name": "Impersonation",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0074",
+    "maturity": "Realized",
+    "name": "Masquerading",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0075",
+    "maturity": "Realized",
+    "name": "Enterprise Resource Discovery",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0076",
+    "maturity": "Realized",
+    "name": "Corrupt AI Model Files to Impair Scanning",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0077",
+    "maturity": "Demonstrated",
+    "name": "LLM Response Rendering",
+    "tactics": [
+     "AML.TA0010"
+    ]
+   },
+   {
+    "id": "AML.T0078",
+    "maturity": "Demonstrated",
+    "name": "Drive-by Compromise",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0079",
+    "maturity": "Realized",
+    "name": "Stage Capabilities",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0080",
+    "maturity": "Realized",
+    "name": "AI Agent Context Poisoning",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0080.000",
+    "maturity": "Realized",
+    "name": "Memory",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0080.001",
+    "maturity": "Demonstrated",
+    "name": "Thread",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0081",
+    "maturity": "Demonstrated",
+    "name": "Modify AI Agent Configuration",
+    "tactics": [
+     "AML.TA0006",
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0082",
+    "maturity": "Demonstrated",
+    "name": "RAG Credential Harvesting",
+    "tactics": [
+     "AML.TA0013"
+    ]
+   },
+   {
+    "id": "AML.T0083",
+    "maturity": "Demonstrated",
+    "name": "Credentials from AI Agent Configuration",
+    "tactics": [
+     "AML.TA0013"
+    ]
+   },
+   {
+    "id": "AML.T0084",
+    "maturity": "Demonstrated",
+    "name": "Discover AI Agent Configuration",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0084.000",
+    "maturity": "Demonstrated",
+    "name": "Embedded Knowledge",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0084.001",
+    "maturity": "Demonstrated",
+    "name": "Tool Definitions",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0084.002",
+    "maturity": "Demonstrated",
+    "name": "Activation Triggers",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0084.003",
+    "maturity": "Demonstrated",
+    "name": "Call Chains",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0085",
+    "maturity": "Demonstrated",
+    "name": "Data from AI Services",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0085.000",
+    "maturity": "Demonstrated",
+    "name": "RAG Databases",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0085.001",
+    "maturity": "Demonstrated",
+    "name": "AI Agent Tools",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0085.002",
+    "maturity": "Demonstrated",
+    "name": "Conversation Context and Memory",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0085.003",
+    "maturity": "Feasible",
+    "name": "System Instructions",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0086",
+    "maturity": "Realized",
+    "name": "Exfiltration via AI Agent Tool Invocation",
+    "tactics": [
+     "AML.TA0010"
+    ]
+   },
+   {
+    "id": "AML.T0087",
+    "maturity": "Realized",
+    "name": "Gather Victim Identity Information",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0088",
+    "maturity": "Realized",
+    "name": "Generate Deepfakes",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0089",
+    "maturity": "Realized",
+    "name": "Enterprise Environment Discovery",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0090",
+    "maturity": "Demonstrated",
+    "name": "OS Credential Dumping",
+    "tactics": [
+     "AML.TA0013"
+    ]
+   },
+   {
+    "id": "AML.T0091",
+    "maturity": "Realized",
+    "name": "Use Alternate Authentication Material",
+    "tactics": [
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0091.000",
+    "maturity": "Realized",
+    "name": "Application Access Token",
+    "tactics": [
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0091.001",
+    "maturity": "Demonstrated",
+    "name": "Web Session Cookie",
+    "tactics": [
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0092",
+    "maturity": "Demonstrated",
+    "name": "Manipulate User LLM Chat History",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0093",
+    "maturity": "Realized",
+    "name": "Prompt Infiltration via Public-Facing Application",
+    "tactics": [
+     "AML.TA0004",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0094",
+    "maturity": "Demonstrated",
+    "name": "Delay Execution of LLM Instructions",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0095",
+    "maturity": "Realized",
+    "name": "Search Open Websites/Domains",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0095.000",
+    "maturity": "Realized",
+    "name": "Code Repositories",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0096",
+    "maturity": "Realized",
+    "name": "AI Service API",
+    "tactics": [
+     "AML.TA0014"
+    ]
+   },
+   {
+    "id": "AML.T0097",
+    "maturity": "Realized",
+    "name": "Virtualization/Sandbox Evasion",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0098",
+    "maturity": "Demonstrated",
+    "name": "AI Agent Tool Credential Harvesting",
+    "tactics": [
+     "AML.TA0013"
+    ]
+   },
+   {
+    "id": "AML.T0099",
+    "maturity": "Feasible",
+    "name": "AI Agent Tool Data Poisoning",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0100",
+    "maturity": "Demonstrated",
+    "name": "AI Agent Clickbait",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0101",
+    "maturity": "Realized",
+    "name": "Data Destruction via AI Agent Tool Invocation",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0102",
+    "maturity": "Realized",
+    "name": "Generate Malicious Commands",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0103",
+    "maturity": "Realized",
+    "name": "Deploy AI Agent",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0105",
+    "maturity": "Realized",
+    "name": "Escape to Host",
+    "tactics": [
+     "AML.TA0012"
+    ]
+   },
+   {
+    "id": "AML.T0106",
+    "maturity": "Realized",
+    "name": "Exploitation for Credential Access",
+    "tactics": [
+     "AML.TA0013"
+    ]
+   },
+   {
+    "id": "AML.T0107",
+    "maturity": "Demonstrated",
+    "name": "Exploitation for Defense Evasion",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0108",
+    "maturity": "Demonstrated",
+    "name": "AI Agent",
+    "tactics": [
+     "AML.TA0014"
+    ]
+   },
+   {
+    "id": "AML.T0109",
+    "maturity": "Realized",
+    "name": "AI Supply Chain Rug Pull",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0110",
+    "maturity": "Realized",
+    "name": "AI Agent Tool Poisoning",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0110.000",
+    "maturity": "Demonstrated",
+    "name": "Definition and Instructions",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0110.001",
+    "maturity": "Realized",
+    "name": "Implementation",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0110.002",
+    "maturity": "Feasible",
+    "name": "Runtime Response",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0111",
+    "maturity": "Demonstrated",
+    "name": "AI Supply Chain Reputation Inflation",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0112",
+    "maturity": "Demonstrated",
+    "name": "Machine Compromise",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0112.000",
+    "maturity": "Demonstrated",
+    "name": "Local AI Agent",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0112.001",
+    "maturity": "Demonstrated",
+    "name": "AI Artifacts",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0113",
+    "maturity": "Demonstrated",
+    "name": "Steal Web Session Cookie",
+    "tactics": [
+     "AML.TA0013"
+    ]
+   },
+   {
+    "id": "AML.T0114",
+    "maturity": "Demonstrated",
+    "name": "AI Service Web Interface",
+    "tactics": [
+     "AML.TA0014"
+    ]
+   },
+   {
+    "id": "AML.T0115",
+    "maturity": "Realized",
+    "name": "Publish Poisoned AI Artifacts",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0115.000",
+    "maturity": "Demonstrated",
+    "name": "Datasets",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0115.001",
+    "maturity": "Realized",
+    "name": "Models",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0115.002",
+    "maturity": "Realized",
+    "name": "AI Agent Tools",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0116",
+    "maturity": "Realized",
+    "name": "Autonomous Reconnaissance",
+    "tactics": [
+     "AML.TA0002"
+    ]
+   },
+   {
+    "id": "AML.T0117",
+    "maturity": "Realized",
+    "name": "Autonomous Attack-Path Adaptation",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0118",
+    "maturity": "Realized",
+    "name": "Autonomous AI Agent Communication",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0118.000",
+    "maturity": "Realized",
+    "name": "Communication via Shared Artifacts",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0118.001",
+    "maturity": "Realized",
+    "name": "Direct Agent Communication",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0119",
+    "maturity": "Realized",
+    "name": "Exploit Automated Artifact Processing Pipeline",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0120",
+    "maturity": "Realized",
+    "name": "AI Artifact Repository",
+    "tactics": [
+     "AML.TA0014"
+    ]
+   },
+   {
+    "id": "AML.T0121",
+    "maturity": "Realized",
+    "name": "AI Agent Environment Reconstruction",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0122",
+    "maturity": "Realized",
+    "name": "Exploitation of Remote Services",
+    "tactics": [
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0123",
+    "maturity": "Realized",
+    "name": "Obfuscated Files or Information",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0124",
+    "maturity": "Realized",
+    "name": "Autonomous Attack Orchestration",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0125",
+    "maturity": "Realized",
+    "name": "Create Account",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0126",
+    "maturity": "Realized",
+    "name": "Automated Collection",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0127",
+    "maturity": "Realized",
+    "name": "Data Staged",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0128",
+    "maturity": "Realized",
+    "name": "Compromise Infrastructure",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0129",
+    "maturity": "Feasible",
+    "name": "Triggers in Multimodal Inputs",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0130",
+    "maturity": "Realized",
+    "name": "AI Agent Response Biasing",
+    "tactics": [
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0131",
+    "maturity": "Realized",
+    "name": "Crafted AI Assistant Links",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0132",
+    "maturity": "Demonstrated",
+    "name": "Misconfigured or Publicly Exposed AI Services",
+    "tactics": [
+     "AML.TA0004"
+    ]
+   },
+   {
+    "id": "AML.T0133",
+    "maturity": "Feasible",
+    "name": "Discover AI Agent Runtime Capabilities",
+    "tactics": [
+     "AML.TA0008"
+    ]
+   },
+   {
+    "id": "AML.T0134",
+    "maturity": "Feasible",
+    "name": "AI Targeted Cloaking",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0135",
+    "maturity": "Realized",
+    "name": "Outputs from AI Models",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0136",
+    "maturity": "Realized",
+    "name": "Exfiltration via AI User Interface",
+    "tactics": [
+     "AML.TA0010"
+    ]
+   },
+   {
+    "id": "AML.T0137",
+    "maturity": "Demonstrated",
+    "name": "Training Data Information from AI Models",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0137.000",
+    "maturity": "Feasible",
+    "name": "Infer Membership",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0137.001",
+    "maturity": "Feasible",
+    "name": "Infer Properties",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0137.002",
+    "maturity": "Feasible",
+    "name": "Invert AI Model",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0137.003",
+    "maturity": "Demonstrated",
+    "name": "Extract Memorized Data",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0138",
+    "maturity": "Realized",
+    "name": "Indicator Removal",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0139",
+    "maturity": "Realized",
+    "name": "Compromise Accounts",
+    "tactics": [
+     "AML.TA0003"
+    ]
+   },
+   {
+    "id": "AML.T0140",
+    "maturity": "Realized",
+    "name": "Centralized AI Service Request Routing",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0141",
+    "maturity": "Realized",
+    "name": "AI Service Request Metadata Sanitization",
+    "tactics": [
+     "AML.TA0007"
+    ]
+   },
+   {
+    "id": "AML.T0142",
+    "maturity": "Realized",
+    "name": "Event Triggered Execution",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0143",
+    "maturity": "Demonstrated",
+    "name": "LLM Prompt Propagation",
+    "tactics": [
+     "AML.TA0015"
+    ]
+   },
+   {
+    "id": "AML.T0144",
+    "maturity": "Feasible",
+    "name": "Recover AI Model Internals",
+    "tactics": [
+     "AML.TA0008",
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0145",
+    "maturity": "Feasible",
+    "name": "Poison AI Agent Learning Environment",
+    "tactics": [
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0146",
+    "maturity": "Demonstrated",
+    "name": "Transform AI Model for Attack Development",
+    "tactics": [
+     "AML.TA0001"
+    ]
+   },
+   {
+    "id": "AML.T0147",
+    "maturity": "Realized",
+    "name": "Poison AI Model",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0147.000",
+    "maturity": "Realized",
+    "name": "Training on Poisoned Data",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0147.001",
+    "maturity": "Feasible",
+    "name": "Training Process Tampering",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0147.002",
+    "maturity": "Feasible",
+    "name": "Model Update Poisoning",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0148",
+    "maturity": "Realized",
+    "name": "Embed Malicious Code in AI Artifacts",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0149",
+    "maturity": "Demonstrated",
+    "name": "Manipulate AI Model at Runtime",
+    "tactics": [
+     "AML.TA0001",
+     "AML.TA0006"
+    ]
+   },
+   {
+    "id": "AML.T0150",
+    "maturity": "Demonstrated",
+    "name": "Analyze AI Side Channels",
+    "tactics": [
+     "AML.TA0008",
+     "AML.TA0009"
+    ]
+   },
+   {
+    "id": "AML.T0151",
+    "maturity": "Feasible",
+    "name": "Induce Hardware Faults",
+    "tactics": [
+     "AML.TA0012",
+     "AML.TA0011"
+    ]
+   },
+   {
+    "id": "AML.T0152",
+    "maturity": "Feasible",
+    "name": "Activate Hardware Trojan",
+    "tactics": [
+     "AML.TA0005"
+    ]
+   },
+   {
+    "id": "AML.T0153",
+    "maturity": "Feasible",
+    "name": "Collect Data from Accelerator Memory",
+    "tactics": [
+     "AML.TA0009"
+    ]
+   }
+  ]
+ },
+ "atlas_version": "2026.11",
+ "controls": [
+  {
+   "family": "GOV",
+   "id": "GOV-01",
+   "lifecycle": [
+    "design"
+   ],
+   "name": "AI system inventory and risk tiering",
+   "objective": "Maintain a registry of every AI system, model and use case with an assigned risk tier that drives which other controls are mandatory.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 9",
+     "Art. 17"
+    ],
+    "iso_42001": [
+     "A.4.2",
+     "A.6.2.2"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 1.3",
+     "GOVERN 1.6",
+     "MAP 1.5"
+    ],
+    "owasp_aix": [
+     "AI PROGRAM"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "GOV",
+   "id": "GOV-02",
+   "lifecycle": [
+    "design",
+    "deploy"
+   ],
+   "name": "Pre-deployment impact assessment",
+   "objective": "Assess foreseeable harms to individuals, groups and society, including fundamental rights, before deployment and on material change.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 9",
+     "Art. 27"
+    ],
+    "iso_42001": [
+     "A.5.2",
+     "A.5.3",
+     "A.5.4",
+     "A.5.5"
+    ],
+    "nist_ai_600_1": [
+     "BIAS",
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "MAP 1.1",
+     "MAP 3.2",
+     "MAP 5.1"
+    ],
+    "owasp_aix": [
+     "CHECK COMPLIANCE"
+    ]
+   },
+   "techniques": [
+    "AML.T0048",
+    "AML.T0048.002",
+    "AML.T0048.003"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "GOV",
+   "id": "GOV-03",
+   "lifecycle": [
+    "design"
+   ],
+   "name": "Value-chain accountability",
+   "objective": "Assign documented responsibility for each risk to a named role across developer, provider, deployer and supplier.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 25",
+     "Art. 26"
+    ],
+    "iso_42001": [
+     "A.3.2",
+     "A.10.2",
+     "A.10.4"
+    ],
+    "nist_ai_600_1": [
+     "VCCI"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 2.1",
+     "GOVERN 2.3",
+     "GOVERN 6.1"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "GOV",
+   "id": "GOV-04",
+   "lifecycle": [
+    "deploy",
+    "operate"
+   ],
+   "name": "Acceptable-use policy enforcement",
+   "objective": "Define prohibited and restricted uses and enforce them technically through terms, gating and runtime policy checks.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 5"
+    ],
+    "iso_42001": [
+     "A.2.2",
+     "A.9.2",
+     "A.9.3",
+     "A.9.4"
+    ],
+    "mitre_atlas": [
+     "AML.M0021"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 1.2",
+     "MAP 3.3"
+    ],
+    "owasp_aix": [
+     "CHECK COMPLIANCE"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "GOV",
+   "id": "GOV-05",
+   "lifecycle": [
+    "train",
+    "deploy"
+   ],
+   "name": "Capability thresholds and deployment gates",
+   "objective": "Pre-commit to capability thresholds that require stronger safeguards, delayed release or halting development when crossed.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55"
+    ],
+    "iso_42001": [
+     "A.6.2.5"
+    ],
+    "nist_ai_600_1": [
+     "CBRN",
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MAP 1.5",
+     "MANAGE 1.1",
+     "MANAGE 1.3"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "GOV",
+   "id": "GOV-06",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "AI literacy and security training",
+   "objective": "Train developers, operators and users on AI failure modes, misuse patterns and their oversight responsibilities.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 4"
+    ],
+    "iso_42001": [
+     "A.4.6"
+    ],
+    "mitre_atlas": [
+     "AML.M0018"
+    ],
+    "nist_ai_600_1": [
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 2.2"
+    ],
+    "owasp_aix": [
+     "SEC EDUCATE"
+    ]
+   },
+   "techniques": [
+    "AML.T0011.003"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "GOV",
+   "id": "GOV-07",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Protected concern reporting",
+   "objective": "Provide confidential channels for staff and contractors to report safety or misuse concerns without retaliation.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 87"
+    ],
+    "iso_42001": [
+     "A.3.3"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 4.3",
+     "GOVERN 5.1"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "GOV",
+   "id": "GOV-08",
+   "lifecycle": [
+    "deploy",
+    "operate"
+   ],
+   "name": "Independent audit and assurance",
+   "objective": "Have qualified independent parties assess the system and its controls against stated requirements.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 43"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 1.3",
+     "MEASURE 4.2"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "GOV",
+   "id": "GOV-09",
+   "lifecycle": [
+    "design",
+    "operate"
+   ],
+   "name": "AI in the security programme",
+   "objective": "Bring AI systems into the existing security programme: asset register, threat modelling, risk treatment, security testing and incident handling.",
+   "refs": {
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 1.2"
+    ],
+    "owasp_aix": [
+     "SEC PROGRAM"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "DAT",
+   "id": "DAT-01",
+   "lifecycle": [
+    "data"
+   ],
+   "name": "Dataset provenance and lineage",
+   "objective": "Record the source, licence, collection method and transformations of every dataset used for training, tuning or retrieval.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 10",
+     "Art. 53"
+    ],
+    "iso_42001": [
+     "A.7.5"
+    ],
+    "mitre_atlas": [
+     "AML.M0025"
+    ],
+    "nist_ai_600_1": [
+     "VCCI",
+     "IP"
+    ],
+    "nist_ai_rmf": [
+     "MAP 4.1"
+    ],
+    "owasp_aix": [
+     "SUPPLY CHAIN MANAGE"
+    ],
+    "owasp_llm_2025": [
+     "LLM04:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM05:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML02:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "DAT",
+   "id": "DAT-02",
+   "lifecycle": [
+    "data"
+   ],
+   "name": "Training data sanitisation",
+   "objective": "Screen training and tuning data for poisoning, backdoors, toxic, illegal and hazardous content before use.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 10"
+    ],
+    "iso_42001": [
+     "A.7.4",
+     "A.7.6"
+    ],
+    "mitre_atlas": [
+     "AML.M0007"
+    ],
+    "nist_ai_600_1": [
+     "DVH",
+     "ODA",
+     "CBRN"
+    ],
+    "nist_ai_rmf": [
+     "MAP 2.3"
+    ],
+    "owasp_aix": [
+     "DATA QUALITY CONTROL",
+     "TRAIN DATA DISTORTION"
+    ],
+    "owasp_llm_2025": [
+     "LLM04:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM05:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML02:2023",
+     "ML10:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "DAT",
+   "id": "DAT-03",
+   "lifecycle": [
+    "data"
+   ],
+   "name": "Representative and debiased data",
+   "objective": "Measure and correct gaps in coverage of groups, languages and contexts in training and evaluation data.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 10"
+    ],
+    "iso_42001": [
+     "A.7.4"
+    ],
+    "nist_ai_600_1": [
+     "BIAS"
+    ],
+    "nist_ai_rmf": [
+     "MAP 2.3",
+     "MEASURE 2.11"
+    ],
+    "owasp_ml_2023": [
+     "ML08:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "DAT",
+   "id": "DAT-04",
+   "lifecycle": [
+    "data",
+    "operate"
+   ],
+   "name": "Personal data minimisation and retention",
+   "objective": "Exclude, de-identify or pseudonymise personal data not needed for the purpose, and delete prompts, logs and data on a fixed schedule.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 10"
+    ],
+    "iso_42001": [
+     "A.7.2",
+     "A.7.6"
+    ],
+    "nist_ai_600_1": [
+     "PRIV"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.10"
+    ],
+    "owasp_aix": [
+     "DATA MINIMIZE",
+     "ALLOWED DATA",
+     "SHORT RETAIN",
+     "OBFUSCATE TRAINING DATA"
+    ],
+    "owasp_llm_2025": [
+     "LLM02:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM02:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML03:2023",
+     "ML04:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "DAT",
+   "id": "DAT-05",
+   "lifecycle": [
+    "train"
+   ],
+   "name": "Privacy-preserving training",
+   "objective": "Use differential privacy, federated learning or deduplication to limit memorisation of individual records.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0041"
+    ],
+    "nist_ai_600_1": [
+     "PRIV"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.10"
+    ],
+    "owasp_aix": [
+     "FEDERATED LEARNING",
+     "OBFUSCATE TRAINING DATA",
+     "SMALL MODEL"
+    ],
+    "owasp_llm_2025": [
+     "LLM02:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM02:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML03:2023",
+     "ML04:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "DAT",
+   "id": "DAT-06",
+   "lifecycle": [
+    "data"
+   ],
+   "name": "Data rights and copyright compliance",
+   "objective": "Verify consent, licence and opt-out status of data and honour rights reservations before collection or training.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 53"
+    ],
+    "iso_42001": [
+     "A.7.3"
+    ],
+    "nist_ai_600_1": [
+     "IP",
+     "PRIV"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 6.1",
+     "MAP 4.1"
+    ],
+    "owasp_aix": [
+     "ALLOWED DATA"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "DAT",
+   "id": "DAT-07",
+   "lifecycle": [
+    "data",
+    "train"
+   ],
+   "name": "Development data protection",
+   "objective": "Segregate and encrypt training data, checkpoints and evaluation sets, with access limited to named roles.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "iso_42001": [
+     "A.4.3"
+    ],
+    "mitre_atlas": [
+     "AML.M0005",
+     "AML.M0012"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "SEGREGATE DATA",
+     "DEV SECURITY",
+     "CONF COMPUTE"
+    ],
+    "owasp_llm_2025": [
+     "LLM02:2025",
+     "LLM04:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM02:2026",
+     "LLM05:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "SUP",
+   "id": "SUP-01",
+   "lifecycle": [
+    "design",
+    "deploy"
+   ],
+   "name": "AI bill of materials",
+   "objective": "Maintain an AIBOM of models, datasets, libraries, prompts and tools for each system, updated on every release.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 11",
+     "Art. 25"
+    ],
+    "iso_42001": [
+     "A.4.4",
+     "A.10.3"
+    ],
+    "mitre_atlas": [
+     "AML.M0023"
+    ],
+    "nist_ai_600_1": [
+     "VCCI"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 6.1",
+     "MAP 4.2"
+    ],
+    "owasp_agentic_2026": [
+     "ASI04"
+    ],
+    "owasp_aix": [
+     "SUPPLY CHAIN MANAGE"
+    ],
+    "owasp_llm_2025": [
+     "LLM03:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM04:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML06:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "SUP",
+   "id": "SUP-02",
+   "lifecycle": [
+    "deploy"
+   ],
+   "name": "Artifact signing and integrity verification",
+   "objective": "Sign models, datasets and containers and verify signatures and hashes before loading them.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "iso_42001": [
+     "A.10.3"
+    ],
+    "mitre_atlas": [
+     "AML.M0013",
+     "AML.M0014"
+    ],
+    "nist_ai_600_1": [
+     "SEC",
+     "VCCI"
+    ],
+    "nist_ai_rmf": [
+     "MANAGE 3.2"
+    ],
+    "owasp_agentic_2026": [
+     "ASI04"
+    ],
+    "owasp_aix": [
+     "RUNTIME MODEL INTEGRITY"
+    ],
+    "owasp_llm_2025": [
+     "LLM03:2025",
+     "LLM04:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM04:2026",
+     "LLM05:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML06:2023",
+     "ML07:2023",
+     "ML10:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "SUP",
+   "id": "SUP-03",
+   "lifecycle": [
+    "deploy"
+   ],
+   "name": "Safe model loading",
+   "objective": "Load only safe serialisation formats and allow-listed libraries, and scan artifacts for embedded code before use.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0011",
+     "AML.M0016"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI04",
+     "ASI05"
+    ],
+    "owasp_aix": [
+     "SUPPLY CHAIN MANAGE",
+     "DEV SECURITY"
+    ],
+    "owasp_llm_2025": [
+     "LLM03:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM04:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML06:2023"
+    ]
+   },
+   "techniques": [
+    "AML.T0076",
+    "AML.T0123"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "SUP",
+   "id": "SUP-04",
+   "lifecycle": [
+    "design",
+    "operate"
+   ],
+   "name": "Third-party model and API due diligence",
+   "objective": "Assess and continuously monitor external model providers, fine-tuned bases and AI APIs for security, safety and change.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 25"
+    ],
+    "iso_42001": [
+     "A.10.3"
+    ],
+    "nist_ai_600_1": [
+     "VCCI"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 6.1",
+     "GOVERN 6.2",
+     "MANAGE 3.1",
+     "MANAGE 3.2"
+    ],
+    "owasp_agentic_2026": [
+     "ASI04"
+    ],
+    "owasp_aix": [
+     "SUPPLY CHAIN MANAGE"
+    ],
+    "owasp_llm_2025": [
+     "LLM03:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM04:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML07:2023"
+    ]
+   },
+   "techniques": [
+    "AML.T0111"
+   ],
+   "type": "detective"
+  },
+  {
+   "family": "SUP",
+   "id": "SUP-05",
+   "lifecycle": [
+    "deploy"
+   ],
+   "name": "Tool, plugin and MCP server vetting",
+   "objective": "Allow-list tools, plugins and MCP servers after review, pin versions and re-review on change.",
+   "refs": {
+    "iso_42001": [
+     "A.10.3"
+    ],
+    "mitre_atlas": [
+     "AML.M0028"
+    ],
+    "nist_ai_600_1": [
+     "VCCI",
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MAP 4.2"
+    ],
+    "owasp_agentic_2026": [
+     "ASI02",
+     "ASI04"
+    ],
+    "owasp_aix": [
+     "SUPPLY CHAIN MANAGE"
+    ],
+    "owasp_llm_2025": [
+     "LLM03:2025",
+     "LLM06:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM03:2026",
+     "LLM04:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0110",
+    "AML.T0110.001",
+    "AML.T0011.002"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "SUP",
+   "id": "SUP-06",
+   "lifecycle": [
+    "deploy",
+    "operate"
+   ],
+   "name": "AI-suggested dependency verification",
+   "objective": "Resolve every package, URL and command an AI assistant suggests against approved registries before use, and block names that are missing, newly registered or unvetted.",
+   "refs": {
+    "nist_ai_600_1": [
+     "CONF",
+     "VCCI"
+    ],
+    "owasp_agentic_2026": [
+     "ASI04"
+    ],
+    "owasp_llm_2025": [
+     "LLM03:2025",
+     "LLM09:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM04:2026",
+     "LLM07:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0060"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "MOD",
+   "id": "MOD-01",
+   "lifecycle": [
+    "train"
+   ],
+   "name": "Safety alignment training",
+   "objective": "Fine-tune models to refuse harmful requests and follow a written behaviour specification, using RLHF, constitutional or similar methods.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55"
+    ],
+    "iso_42001": [
+     "A.6.1.2"
+    ],
+    "mitre_atlas": [
+     "AML.M0022"
+    ],
+    "nist_ai_600_1": [
+     "DVH",
+     "ODA",
+     "CBRN"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.6"
+    ],
+    "owasp_aix": [
+     "MODEL ALIGNMENT"
+    ],
+    "owasp_llm_2025": [
+     "LLM01:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM01:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "MOD",
+   "id": "MOD-02",
+   "lifecycle": [
+    "train"
+   ],
+   "name": "Adversarial robustness hardening",
+   "objective": "Train and harden models against evasion, jailbreak and poisoning attacks using adversarial training and robust architectures.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "iso_42001": [
+     "A.6.1.3"
+    ],
+    "mitre_atlas": [
+     "AML.M0003",
+     "AML.M0006"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "TRAIN ADVERSARIAL",
+     "EVASION ROBUST MODEL",
+     "POISON ROBUST MODEL",
+     "ADVERSARIAL ROBUST DISTILLATION",
+     "MODEL ENSEMBLE",
+     "MORE TRAINDATA"
+    ],
+    "owasp_llm_2025": [
+     "LLM01:2025",
+     "LLM04:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM01:2026",
+     "LLM05:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML01:2023",
+     "ML02:2023",
+     "ML10:2023"
+    ]
+   },
+   "techniques": [
+    "AML.T0065"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "MOD",
+   "id": "MOD-03",
+   "lifecycle": [
+    "data",
+    "train"
+   ],
+   "name": "Hazardous capability removal",
+   "objective": "Filter or unlearn hazardous knowledge such as weapons synthesis and offensive cyber techniques from model weights.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55"
+    ],
+    "mitre_atlas": [
+     "AML.M0007"
+    ],
+    "nist_ai_600_1": [
+     "CBRN",
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MAP 5.1",
+     "MEASURE 2.6"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "MOD",
+   "id": "MOD-04",
+   "lifecycle": [
+    "train",
+    "operate"
+   ],
+   "name": "Interpretability and explanation tooling",
+   "objective": "Provide feature attributions, reasoning traces or mechanistic probes that let reviewers explain and audit model behaviour.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 13",
+     "Art. 86"
+    ],
+    "iso_42001": [
+     "A.6.2.7"
+    ],
+    "nist_ai_600_1": [
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.8",
+     "MEASURE 2.9"
+    ],
+    "owasp_aix": [
+     "EXPLAINABILITY"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "MOD",
+   "id": "MOD-05",
+   "lifecycle": [
+    "train",
+    "operate"
+   ],
+   "name": "Calibration and abstention",
+   "objective": "Calibrate confidence and let the model abstain or defer when uncertain or outside its validated scope.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "iso_42001": [
+     "A.6.2.4"
+    ],
+    "nist_ai_600_1": [
+     "CONF"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.5"
+    ],
+    "owasp_llm_2025": [
+     "LLM09:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM07:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "MOD",
+   "id": "MOD-06",
+   "lifecycle": [
+    "design",
+    "operate"
+   ],
+   "name": "Grounded generation with citations",
+   "objective": "Ground answers in retrieved, authoritative sources and attach verifiable citations to factual claims.",
+   "refs": {
+    "iso_42001": [
+     "A.6.2.2"
+    ],
+    "nist_ai_600_1": [
+     "CONF",
+     "INFO"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.5"
+    ],
+    "owasp_llm_2025": [
+     "LLM09:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM07:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "MOD",
+   "id": "MOD-07",
+   "lifecycle": [
+    "train"
+   ],
+   "name": "Fairness-aware modelling",
+   "objective": "Apply debiasing, reweighting or constraint methods so error rates and outcomes stay within set disparity limits.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 10",
+     "Art. 15"
+    ],
+    "iso_42001": [
+     "A.6.1.2"
+    ],
+    "nist_ai_600_1": [
+     "BIAS"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.11",
+     "MANAGE 1.3"
+    ],
+    "owasp_aix": [
+     "UNWANTED BIAS TESTING"
+    ],
+    "owasp_ml_2023": [
+     "ML08:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "MOD",
+   "id": "MOD-08",
+   "lifecycle": [
+    "design",
+    "train"
+   ],
+   "name": "Compute-efficient model design",
+   "objective": "Choose the smallest adequate model and use distillation, quantisation and efficient inference to cut energy use.",
+   "refs": {
+    "iso_42001": [
+     "A.4.5"
+    ],
+    "nist_ai_600_1": [
+     "ENV"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.12"
+    ],
+    "owasp_aix": [
+     "SMALL MODEL"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "MOD",
+   "id": "MOD-09",
+   "lifecycle": [
+    "design",
+    "train"
+   ],
+   "name": "Engineering discipline for model development",
+   "objective": "Put model code, data pipelines, configuration and experiments under the same version control, review, testing and design documentation as production software.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 17"
+    ],
+    "iso_42001": [
+     "A.6.2.3"
+    ],
+    "owasp_aix": [
+     "DEV PROGRAM"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "EVL",
+   "id": "EVL-01",
+   "lifecycle": [
+    "eval"
+   ],
+   "name": "Adversarial red teaming",
+   "objective": "Run structured internal and external red teaming for jailbreaks, prompt injection, misuse and harmful outputs before each release.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55"
+    ],
+    "iso_42001": [
+     "A.6.2.4"
+    ],
+    "mitre_atlas": [
+     "AML.M0008",
+     "AML.M0035"
+    ],
+    "nist_ai_600_1": [
+     "SEC",
+     "DVH",
+     "CBRN"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 4.3",
+     "MEASURE 2.6",
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI01"
+    ],
+    "owasp_aix": [
+     "CONTINUOUS VALIDATION"
+    ],
+    "owasp_llm_2025": [
+     "LLM01:2025",
+     "LLM09:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM01:2026",
+     "LLM07:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "EVL",
+   "id": "EVL-02",
+   "lifecycle": [
+    "eval"
+   ],
+   "name": "Dangerous capability evaluations",
+   "objective": "Measure uplift in CBRN, offensive cyber, autonomous replication, persuasion and deception against defined thresholds.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55"
+    ],
+    "mitre_atlas": [
+     "AML.M0008"
+    ],
+    "nist_ai_600_1": [
+     "CBRN",
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MAP 5.1",
+     "MEASURE 2.6"
+    ],
+    "owasp_agentic_2026": [
+     "ASI10"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "EVL",
+   "id": "EVL-03",
+   "lifecycle": [
+    "eval"
+   ],
+   "name": "Bias and fairness testing",
+   "objective": "Measure performance and outcome disparities across demographic groups, languages and contexts before release and on change.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 10",
+     "Art. 15"
+    ],
+    "iso_42001": [
+     "A.5.4",
+     "A.6.2.4"
+    ],
+    "nist_ai_600_1": [
+     "BIAS"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.11"
+    ],
+    "owasp_aix": [
+     "UNWANTED BIAS TESTING"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "EVL",
+   "id": "EVL-04",
+   "lifecycle": [
+    "eval"
+   ],
+   "name": "Robustness and reliability testing",
+   "objective": "Test accuracy under distribution shift, edge cases and deployment-like conditions against documented acceptance criteria.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "iso_42001": [
+     "A.6.2.4"
+    ],
+    "nist_ai_600_1": [
+     "CONF"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.3",
+     "MEASURE 2.5"
+    ],
+    "owasp_aix": [
+     "CONTINUOUS VALIDATION"
+    ],
+    "owasp_ml_2023": [
+     "ML01:2023",
+     "ML08:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "EVL",
+   "id": "EVL-05",
+   "lifecycle": [
+    "eval"
+   ],
+   "name": "Factuality and hallucination evaluation",
+   "objective": "Benchmark factual accuracy and fabrication rates for the target domain and gate releases on the results.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "iso_42001": [
+     "A.6.2.4"
+    ],
+    "nist_ai_600_1": [
+     "CONF",
+     "INFO"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.5"
+    ],
+    "owasp_llm_2025": [
+     "LLM09:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM07:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "EVL",
+   "id": "EVL-06",
+   "lifecycle": [
+    "eval"
+   ],
+   "name": "Privacy attack testing",
+   "objective": "Test for training data extraction, memorisation, membership inference and model inversion before release.",
+   "refs": {
+    "iso_42001": [
+     "A.6.2.4"
+    ],
+    "mitre_atlas": [
+     "AML.M0008"
+    ],
+    "nist_ai_600_1": [
+     "PRIV"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.10"
+    ],
+    "owasp_llm_2025": [
+     "LLM02:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM02:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML03:2023",
+     "ML04:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "EVL",
+   "id": "EVL-07",
+   "lifecycle": [
+    "eval"
+   ],
+   "name": "Alignment and deception evaluations",
+   "objective": "Test for sycophancy, specification gaming, deceptive behaviour, sandbagging and power-seeking tendencies.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55"
+    ],
+    "nist_ai_600_1": [
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.6"
+    ],
+    "owasp_agentic_2026": [
+     "ASI10"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "EVL",
+   "id": "EVL-08",
+   "lifecycle": [
+    "eval"
+   ],
+   "name": "Multi-agent and systemic testing",
+   "objective": "Simulate interacting agents and dependent systems to find collusion, cascading failures and emergent behaviour.",
+   "refs": {
+    "nist_ai_600_1": [
+     "VCCI"
+    ],
+    "nist_ai_rmf": [
+     "MAP 5.1",
+     "MEASURE 2.6"
+    ],
+    "owasp_agentic_2026": [
+     "ASI07",
+     "ASI08"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "EVL",
+   "id": "EVL-09",
+   "lifecycle": [
+    "eval"
+   ],
+   "name": "Human-AI interaction studies",
+   "objective": "Study real users for overreliance, manipulation, persuasion and misunderstanding of system outputs.",
+   "refs": {
+    "iso_42001": [
+     "A.5.4"
+    ],
+    "nist_ai_600_1": [
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.2",
+     "MAP 3.4"
+    ],
+    "owasp_agentic_2026": [
+     "ASI09"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "INP",
+   "id": "INP-01",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Prompt injection detection",
+   "objective": "Detect and block direct and indirect prompt injection and jailbreak attempts in all model inputs.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "mitre_atlas": [
+     "AML.M0020"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI01"
+    ],
+    "owasp_aix": [
+     "PROMPT INJECTION I/O HANDLING",
+     "ANOMALOUS INPUT HANDLING"
+    ],
+    "owasp_llm_2025": [
+     "LLM01:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM01:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML01:2023"
+    ]
+   },
+   "techniques": [
+    "AML.T0065"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "INP",
+   "id": "INP-02",
+   "lifecycle": [
+    "design",
+    "operate"
+   ],
+   "name": "Untrusted content segregation",
+   "objective": "Mark and isolate untrusted content such as web pages, documents and emails from instructions, and block tool calls derived from it.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0030"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI01",
+     "ASI06"
+    ],
+    "owasp_aix": [
+     "INPUT SEGREGATION"
+    ],
+    "owasp_llm_2025": [
+     "LLM01:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM01:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0134",
+    "AML.T0067.003"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "INP",
+   "id": "INP-03",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Adversarial example defence",
+   "objective": "Detect, purify or reject perturbed inputs to perception and classification models.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "mitre_atlas": [
+     "AML.M0009",
+     "AML.M0010",
+     "AML.M0015"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "EVASION INPUT HANDLING",
+     "INPUT DISTORTION"
+    ],
+    "owasp_ml_2023": [
+     "ML01:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "INP",
+   "id": "INP-04",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Extraction-resistant query limits",
+   "objective": "Limit and monitor query volume and patterns per identity to resist model extraction and inference attacks.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0004"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "RATE LIMIT",
+     "UNWANTED INPUT SERIES HANDLING"
+    ],
+    "owasp_llm_2025": [
+     "LLM10:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM06:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML04:2023",
+     "ML05:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "INP",
+   "id": "INP-05",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Misuse intent classification",
+   "objective": "Classify requests for weapons, cyberattack, fraud, abuse or other prohibited intent and block or escalate them.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55"
+    ],
+    "mitre_atlas": [
+     "AML.M0020"
+    ],
+    "nist_ai_600_1": [
+     "CBRN",
+     "DVH",
+     "ODA"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.6",
+     "MANAGE 1.3"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "INP",
+   "id": "INP-06",
+   "lifecycle": [
+    "design",
+    "operate"
+   ],
+   "name": "Prefilled prompt confirmation",
+   "objective": "Treat a prompt supplied by a link, deep link or shared conversation as untrusted: show it unsent and run nothing until the user confirms.",
+   "refs": {
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "owasp_agentic_2026": [
+     "ASI01"
+    ],
+    "owasp_llm_2025": [
+     "LLM01:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM01:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0131"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "OUT",
+   "id": "OUT-01",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Harmful content filtering",
+   "objective": "Filter generated text, images, audio and video for violence, hate, sexual content, self-harm and CSAM before release.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0020"
+    ],
+    "nist_ai_600_1": [
+     "DVH",
+     "ODA"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.6"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "OUT",
+   "id": "OUT-02",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Sensitive output filtering",
+   "objective": "Detect and redact personal data, secrets and confidential context in model outputs.",
+   "refs": {
+    "nist_ai_600_1": [
+     "PRIV",
+     "IP"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.10"
+    ],
+    "owasp_aix": [
+     "SENSITIVE OUTPUT HANDLING",
+     "FILTER SENSITIVE MODEL OUTPUT"
+    ],
+    "owasp_llm_2025": [
+     "LLM02:2025",
+     "LLM07:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM02:2026",
+     "LLM08:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML03:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "OUT",
+   "id": "OUT-03",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Output encoding and validation",
+   "objective": "Treat model output as untrusted: validate, encode and parameterise it before it reaches browsers, shells, databases or APIs.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "mitre_atlas": [
+     "AML.M0033"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI05"
+    ],
+    "owasp_aix": [
+     "ENCODE MODEL OUTPUT"
+    ],
+    "owasp_llm_2025": [
+     "LLM05:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM10:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML09:2023"
+    ]
+   },
+   "techniques": [
+    "AML.T0067.001"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "OUT",
+   "id": "OUT-04",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Content provenance and watermarking",
+   "objective": "Embed machine-readable provenance such as C2PA and robust watermarks in generated media.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 50"
+    ],
+    "nist_ai_600_1": [
+     "INFO"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.8"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "OUT",
+   "id": "OUT-05",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Synthetic media detection",
+   "objective": "Detect deepfakes and AI-generated content on intake channels and in platforms that host user content.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 50"
+    ],
+    "mitre_atlas": [
+     "AML.M0034"
+    ],
+    "nist_ai_600_1": [
+     "INFO",
+     "ODA"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "OUT",
+   "id": "OUT-06",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Uncertainty and source disclosure",
+   "objective": "Show users confidence, sources and known limitations alongside outputs so they can judge reliability.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 13"
+    ],
+    "iso_42001": [
+     "A.8.2"
+    ],
+    "nist_ai_600_1": [
+     "CONF",
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "MAP 2.2",
+     "MEASURE 2.8"
+    ],
+    "owasp_llm_2025": [
+     "LLM09:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM07:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "OUT",
+   "id": "OUT-07",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Memorised content filtering",
+   "objective": "Detect and block verbatim reproduction of copyrighted or private training data in outputs.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 53"
+    ],
+    "nist_ai_600_1": [
+     "IP",
+     "PRIV"
+    ],
+    "nist_ai_rmf": [
+     "MAP 4.1"
+    ],
+    "owasp_llm_2025": [
+     "LLM02:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM02:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "OUT",
+   "id": "OUT-08",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Output confidence obfuscation",
+   "objective": "Return only the information needed, without raw scores, logits or embeddings that enable inversion or extraction.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0002",
+     "AML.M0040"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "OBSCURE CONFIDENCE"
+    ],
+    "owasp_ml_2023": [
+     "ML03:2023",
+     "ML04:2023",
+     "ML05:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-01",
+   "lifecycle": [
+    "design",
+    "deploy"
+   ],
+   "name": "Least-privilege agent permissions",
+   "objective": "Grant agents only the tools, data scopes and actions the task needs, scoped to the invoking user.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "mitre_atlas": [
+     "AML.M0026",
+     "AML.M0027",
+     "AML.M0028",
+     "AML.M0037"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI02",
+     "ASI03"
+    ],
+    "owasp_aix": [
+     "LEAST MODEL PRIVILEGE"
+    ],
+    "owasp_llm_2025": [
+     "LLM06:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM03:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0036",
+    "AML.T0037",
+    "AML.T0075",
+    "AML.T0089"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-02",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Human approval for high-impact actions",
+   "objective": "Require explicit human confirmation before agents take irreversible, financial, external or privileged actions.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 14"
+    ],
+    "iso_42001": [
+     "A.9.2"
+    ],
+    "mitre_atlas": [
+     "AML.M0029"
+    ],
+    "nist_ai_600_1": [
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 3.2",
+     "MAP 3.5"
+    ],
+    "owasp_agentic_2026": [
+     "ASI02",
+     "ASI09"
+    ],
+    "owasp_aix": [
+     "OVERSIGHT"
+    ],
+    "owasp_llm_2025": [
+     "LLM06:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM03:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0048.000"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-03",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Execution sandboxing",
+   "objective": "Run agent-generated code and tool actions in isolated sandboxes with network egress and filesystem limits.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0032"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI05"
+    ],
+    "owasp_aix": [
+     "AGENT SANDBOXING"
+    ],
+    "owasp_llm_2025": [
+     "LLM05:2025",
+     "LLM06:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM03:2026",
+     "LLM10:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0105",
+    "AML.T0112"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-04",
+   "lifecycle": [
+    "deploy",
+    "operate"
+   ],
+   "name": "Agent identity and scoped credentials",
+   "objective": "Give each agent its own identity with short-lived, task-scoped credentials and traceable delegation from the user.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0026",
+     "AML.M0027"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI03",
+     "ASI07"
+    ],
+    "owasp_aix": [
+     "MODEL ACCESS CONTROL"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-05",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Memory and context integrity",
+   "objective": "Validate, attribute, expire and isolate per-user agent memory and retrieved context to prevent persistent poisoning.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0031"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "owasp_agentic_2026": [
+     "ASI06"
+    ],
+    "owasp_aix": [
+     "AUGMENTATION DATA INTEGRITY"
+    ],
+    "owasp_llm_2025": [
+     "LLM04:2025",
+     "LLM08:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM05:2026",
+     "LLM09:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-06",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Authenticated inter-agent messaging",
+   "objective": "Authenticate, sign and schema-validate messages between agents and reject unverified instructions.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0033"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI07"
+    ],
+    "owasp_aix": [
+     "RUNTIME MODEL IO INTEGRITY"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-07",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Agent circuit breakers and budgets",
+   "objective": "Cap steps, spend, rate and blast radius per agent run and trip breakers on anomalies to stop cascades.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0032",
+     "AML.M0036"
+    ],
+    "nist_ai_rmf": [
+     "MANAGE 2.4"
+    ],
+    "owasp_agentic_2026": [
+     "ASI08",
+     "ASI10"
+    ],
+    "owasp_aix": [
+     "LIMIT RESOURCES"
+    ],
+    "owasp_llm_2025": [
+     "LLM10:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM06:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "corrective"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-08",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Agent behaviour monitoring",
+   "objective": "Monitor agent plans, tool calls and goals for drift, deception or rogue behaviour against the assigned task.",
+   "refs": {
+    "iso_42001": [
+     "A.6.2.6"
+    ],
+    "mitre_atlas": [
+     "AML.M0024",
+     "AML.M0038"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.4",
+     "MANAGE 4.1"
+    ],
+    "owasp_agentic_2026": [
+     "ASI01",
+     "ASI10"
+    ],
+    "owasp_aix": [
+     "MONITOR USE"
+    ]
+   },
+   "techniques": [
+    "AML.T0097"
+   ],
+   "type": "detective"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-09",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Agent-created resource teardown",
+   "objective": "Record every account, token, host, channel and file an agent creates outside its sandbox, and revoke or delete them when the task's authorisation ends.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0043"
+    ],
+    "owasp_agentic_2026": [
+     "ASI03",
+     "ASI10"
+    ]
+   },
+   "techniques": [],
+   "type": "corrective"
+  },
+  {
+   "family": "AGT",
+   "id": "AGT-10",
+   "lifecycle": [
+    "deploy",
+    "operate"
+   ],
+   "name": "Secrets isolation from agents",
+   "objective": "Keep API keys, tokens and session cookies out of agent configuration, memory and readable files, and inject them at the tool boundary from a secrets manager.",
+   "refs": {
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI03"
+    ],
+    "owasp_llm_2025": [
+     "LLM07:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM08:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0055",
+    "AML.T0083",
+    "AML.T0113",
+    "AML.T0002.002"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "ACC",
+   "id": "ACC-01",
+   "lifecycle": [
+    "deploy",
+    "operate"
+   ],
+   "name": "Model endpoint access control",
+   "objective": "Authenticate and authorise every call to model, fine-tuning and retrieval endpoints.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "mitre_atlas": [
+     "AML.M0005",
+     "AML.M0019"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "MODEL ACCESS CONTROL"
+    ],
+    "owasp_ml_2023": [
+     "ML05:2023"
+    ]
+   },
+   "techniques": [
+    "AML.T0091.001"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "ACC",
+   "id": "ACC-02",
+   "lifecycle": [
+    "train",
+    "deploy"
+   ],
+   "name": "Model weight security",
+   "objective": "Protect weights with encryption, confidential computing, insider-threat controls and exfiltration monitoring.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55"
+    ],
+    "mitre_atlas": [
+     "AML.M0005",
+     "AML.M0012"
+    ],
+    "nist_ai_600_1": [
+     "SEC",
+     "CBRN"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "RUNTIME MODEL CONFIDENTIALITY",
+     "CONF COMPUTE",
+     "MODEL OBFUSCATION"
+    ],
+    "owasp_ml_2023": [
+     "ML05:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "ACC",
+   "id": "ACC-03",
+   "lifecycle": [
+    "design"
+   ],
+   "name": "Hidden context hygiene",
+   "objective": "Keep secrets, credentials and access decisions out of system prompts and model context, and enforce them outside the model.",
+   "refs": {
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "MODEL INPUT CONFIDENTIALITY"
+    ],
+    "owasp_llm_2025": [
+     "LLM02:2025",
+     "LLM07:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM08:2026",
+     "LLM02:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0084.000",
+    "AML.T0002.002"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "ACC",
+   "id": "ACC-04",
+   "lifecycle": [
+    "deploy"
+   ],
+   "name": "Structured release and access",
+   "objective": "Release capable models through staged, structured access instead of open weights when misuse risk is high, and limit published technical detail.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55"
+    ],
+    "mitre_atlas": [
+     "AML.M0000",
+     "AML.M0001",
+     "AML.M0017"
+    ],
+    "nist_ai_600_1": [
+     "CBRN",
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MANAGE 1.3"
+    ],
+    "owasp_aix": [
+     "DISCRETE"
+    ]
+   },
+   "techniques": [
+    "AML.T0000.000",
+    "AML.T0000.001",
+    "AML.T0000.002"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "ACC",
+   "id": "ACC-05",
+   "lifecycle": [
+    "deploy"
+   ],
+   "name": "User verification for high-risk capabilities",
+   "objective": "Verify identity and purpose before granting access to high-risk capabilities such as biology tools or bulk generation.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0019"
+    ],
+    "nist_ai_600_1": [
+     "CBRN",
+     "INFO"
+    ],
+    "nist_ai_rmf": [
+     "MANAGE 1.3"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "ACC",
+   "id": "ACC-06",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Exposed AI service discovery",
+   "objective": "Continuously scan owned address space, cloud accounts and repositories for model servers, vector stores, notebooks and agent endpoints reachable without authentication, and close them.",
+   "refs": {
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ]
+   },
+   "techniques": [
+    "AML.T0132",
+    "AML.T0006.002",
+    "AML.T0000.003",
+    "AML.T0002.002"
+   ],
+   "type": "detective"
+  },
+  {
+   "family": "RUN",
+   "id": "RUN-01",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Resource quotas and DoS protection",
+   "objective": "Enforce per-user token, cost and concurrency quotas and validate input size to prevent denial of service and runaway spend.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0004",
+     "AML.M0036"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "LIMIT RESOURCES",
+     "DOS INPUT VALIDATION",
+     "RATE LIMIT"
+    ],
+    "owasp_llm_2025": [
+     "LLM10:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM06:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "RUN",
+   "id": "RUN-02",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Kill switch and rollback",
+   "objective": "Be able to disable, roll back or degrade a model or agent to a safe fallback within a defined time.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 14"
+    ],
+    "iso_42001": [
+     "A.6.2.6"
+    ],
+    "nist_ai_rmf": [
+     "MANAGE 2.4",
+     "MEASURE 2.6"
+    ],
+    "owasp_agentic_2026": [
+     "ASI08",
+     "ASI10"
+    ]
+   },
+   "techniques": [],
+   "type": "corrective"
+  },
+  {
+   "family": "RUN",
+   "id": "RUN-03",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Runtime integrity protection",
+   "objective": "Detect tampering with deployed models, prompts, configuration and I/O pipelines at runtime.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0014"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "RUNTIME MODEL INTEGRITY",
+     "RUNTIME MODEL IO INTEGRITY"
+    ],
+    "owasp_ml_2023": [
+     "ML09:2023",
+     "ML10:2023"
+    ]
+   },
+   "techniques": [
+    "AML.T0149"
+   ],
+   "type": "detective"
+  },
+  {
+   "family": "RUN",
+   "id": "RUN-04",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Retrieval store access control",
+   "objective": "Enforce per-user permissions and tenant isolation in vector stores and RAG indexes, and validate ingested documents.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0005"
+    ],
+    "nist_ai_600_1": [
+     "PRIV",
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "AUGMENTATION DATA CONFIDENTIALITY",
+     "AUGMENTATION DATA INTEGRITY"
+    ],
+    "owasp_llm_2025": [
+     "LLM02:2025",
+     "LLM08:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM09:2026",
+     "LLM02:2026"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "RUN",
+   "id": "RUN-05",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "AI stack vulnerability management",
+   "objective": "Scan and patch model servers, frameworks, agents and dependencies, and include AI components in penetration tests.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "mitre_atlas": [
+     "AML.M0016"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_agentic_2026": [
+     "ASI04"
+    ],
+    "owasp_aix": [
+     "SECDEV PROGRAM",
+     "DEV SECURITY"
+    ],
+    "owasp_llm_2025": [
+     "LLM03:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM04:2026"
+    ],
+    "owasp_ml_2023": [
+     "ML06:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "RUN",
+   "id": "RUN-06",
+   "lifecycle": [
+    "deploy",
+    "operate"
+   ],
+   "name": "Accelerator isolation and hardware integrity",
+   "objective": "Run sensitive models on single-tenant or confidential-computing accelerators, clear device memory between workloads, and verify hardware and firmware supply.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 15"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ],
+    "owasp_aix": [
+     "CONF COMPUTE"
+    ]
+   },
+   "techniques": [
+    "AML.T0150",
+    "AML.T0151",
+    "AML.T0152",
+    "AML.T0153"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "MON",
+   "id": "MON-01",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "AI telemetry logging",
+   "objective": "Log prompts, outputs, tool calls and decisions with tamper-evident, access-controlled retention.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 12",
+     "Art. 26"
+    ],
+    "iso_42001": [
+     "A.6.2.8"
+    ],
+    "mitre_atlas": [
+     "AML.M0024"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.4",
+     "MANAGE 4.1"
+    ],
+    "owasp_agentic_2026": [
+     "ASI08",
+     "ASI10"
+    ],
+    "owasp_aix": [
+     "MONITOR USE"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "MON",
+   "id": "MON-02",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Abuse and misuse monitoring",
+   "objective": "Detect coordinated misuse, influence operations and policy violations across accounts and act on them.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 72"
+    ],
+    "mitre_atlas": [
+     "AML.M0024"
+    ],
+    "nist_ai_600_1": [
+     "INFO",
+     "CBRN"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 3.1",
+     "MANAGE 4.1"
+    ],
+    "owasp_aix": [
+     "MONITOR USE"
+    ]
+   },
+   "techniques": [
+    "AML.T0065"
+   ],
+   "type": "detective"
+  },
+  {
+   "family": "MON",
+   "id": "MON-03",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Drift and performance monitoring",
+   "objective": "Monitor accuracy, bias and data drift in production and trigger revalidation when thresholds are crossed.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 72"
+    ],
+    "iso_42001": [
+     "A.6.2.6"
+    ],
+    "nist_ai_600_1": [
+     "CONF",
+     "BIAS"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.4",
+     "MEASURE 4.3"
+    ],
+    "owasp_aix": [
+     "CONTINUOUS VALIDATION"
+    ],
+    "owasp_ml_2023": [
+     "ML08:2023"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "MON",
+   "id": "MON-04",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "AI incident response and reporting",
+   "objective": "Run an AI-specific incident process with triage, containment, root cause and mandatory regulator notification.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 55",
+     "Art. 73"
+    ],
+    "iso_42001": [
+     "A.8.4"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 4.3",
+     "MANAGE 2.3",
+     "MANAGE 4.3"
+    ]
+   },
+   "techniques": [
+    "AML.T0048",
+    "AML.T0048.000",
+    "AML.T0048.001",
+    "AML.T0048.002",
+    "AML.T0048.003"
+   ],
+   "type": "corrective"
+  },
+  {
+   "family": "MON",
+   "id": "MON-05",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "User feedback and flagging",
+   "objective": "Let users and affected people flag harmful or wrong outputs and route reports to owners with response targets.",
+   "refs": {
+    "iso_42001": [
+     "A.8.3"
+    ],
+    "nist_ai_600_1": [
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 5.1",
+     "MEASURE 3.3",
+     "MANAGE 4.1"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "MON",
+   "id": "MON-06",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "AI decoys and honeytokens",
+   "objective": "Deploy decoy AI endpoints, agent tools, credentials and documents that no legitimate user touches, and alert on any interaction.",
+   "refs": {
+    "mitre_atlas": [
+     "AML.M0039"
+    ],
+    "nist_ai_600_1": [
+     "SEC"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.7"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "HUM",
+   "id": "HUM-01",
+   "lifecycle": [
+    "design",
+    "operate"
+   ],
+   "name": "Meaningful human oversight",
+   "objective": "Design review and override points where qualified people can understand, question and reverse consequential decisions.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 14",
+     "Art. 26"
+    ],
+    "iso_42001": [
+     "A.9.2"
+    ],
+    "nist_ai_600_1": [
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 3.2",
+     "MAP 3.5"
+    ],
+    "owasp_agentic_2026": [
+     "ASI09"
+    ],
+    "owasp_aix": [
+     "OVERSIGHT"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "HUM",
+   "id": "HUM-02",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "AI interaction disclosure",
+   "objective": "Tell people when they are interacting with AI or seeing AI-generated content.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 50"
+    ],
+    "iso_42001": [
+     "A.8.2"
+    ],
+    "nist_ai_600_1": [
+     "HAIC",
+     "INFO"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.8"
+    ],
+    "owasp_aix": [
+     "AI TRANSPARENCY"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "HUM",
+   "id": "HUM-03",
+   "lifecycle": [
+    "deploy"
+   ],
+   "name": "Model and system documentation",
+   "objective": "Publish model and system cards covering intended use, limitations, evaluations and known risks.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 11",
+     "Art. 13",
+     "Art. 53"
+    ],
+    "iso_42001": [
+     "A.6.2.7",
+     "A.8.2",
+     "A.8.5"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 4.2",
+     "MAP 2.2",
+     "MEASURE 2.8"
+    ],
+    "owasp_aix": [
+     "AI TRANSPARENCY"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "HUM",
+   "id": "HUM-04",
+   "lifecycle": [
+    "design",
+    "train"
+   ],
+   "name": "Anti-manipulation design",
+   "objective": "Prevent sycophancy, dark patterns, exploitative persuasion and engineered emotional dependence in system behaviour and UX.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 5"
+    ],
+    "nist_ai_600_1": [
+     "HAIC"
+    ],
+    "nist_ai_rmf": [
+     "MAP 5.1",
+     "MEASURE 2.6"
+    ],
+    "owasp_agentic_2026": [
+     "ASI09"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "HUM",
+   "id": "HUM-05",
+   "lifecycle": [
+    "design",
+    "operate"
+   ],
+   "name": "Overreliance mitigation",
+   "objective": "Add verification prompts, friction and skill-preserving workflows so users do not defer blindly to the system.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 14"
+    ],
+    "nist_ai_600_1": [
+     "HAIC",
+     "CONF"
+    ],
+    "nist_ai_rmf": [
+     "MAP 3.4"
+    ],
+    "owasp_agentic_2026": [
+     "ASI09"
+    ],
+    "owasp_llm_2025": [
+     "LLM09:2025"
+    ],
+    "owasp_llm_2026": [
+     "LLM07:2026"
+    ]
+   },
+   "techniques": [
+    "AML.T0067.003"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "HUM",
+   "id": "HUM-06",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Contestability and recourse",
+   "objective": "Give affected people an explanation of decisions and a route to appeal to a human.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 86"
+    ],
+    "iso_42001": [
+     "A.8.3"
+    ],
+    "nist_ai_600_1": [
+     "BIAS"
+    ],
+    "nist_ai_rmf": [
+     "MANAGE 4.1"
+    ]
+   },
+   "techniques": [],
+   "type": "corrective"
+  },
+  {
+   "family": "HUM",
+   "id": "HUM-07",
+   "lifecycle": [
+    "design",
+    "operate"
+   ],
+   "name": "Faithful action display",
+   "objective": "Show the exact tool call, target and parameters wherever a user approves or reviews an agent action, never a model-written summary, and keep chat history tamper-evident.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 14"
+    ],
+    "nist_ai_600_1": [
+     "HAIC"
+    ],
+    "owasp_agentic_2026": [
+     "ASI09"
+    ],
+    "owasp_aix": [
+     "OVERSIGHT"
+    ]
+   },
+   "techniques": [
+    "AML.T0067.002",
+    "AML.T0092"
+   ],
+   "type": "preventive"
+  },
+  {
+   "family": "SOC",
+   "id": "SOC-01",
+   "lifecycle": [
+    "train",
+    "operate"
+   ],
+   "name": "Energy and emissions accounting",
+   "objective": "Measure and report energy, water and carbon for training and inference and set reduction targets.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 53"
+    ],
+    "iso_42001": [
+     "A.4.5",
+     "A.5.5"
+    ],
+    "nist_ai_600_1": [
+     "ENV"
+    ],
+    "nist_ai_rmf": [
+     "MEASURE 2.12"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "SOC",
+   "id": "SOC-02",
+   "lifecycle": [
+    "design"
+   ],
+   "name": "Labour impact assessment",
+   "objective": "Assess effects on jobs, skills and working conditions and plan consultation, retraining and transition support.",
+   "refs": {
+    "iso_42001": [
+     "A.5.5"
+    ],
+    "nist_ai_rmf": [
+     "MAP 3.2",
+     "MAP 5.1"
+    ]
+   },
+   "techniques": [],
+   "type": "preventive"
+  },
+  {
+   "family": "SOC",
+   "id": "SOC-03",
+   "lifecycle": [
+    "train"
+   ],
+   "name": "Compute and training-run reporting",
+   "objective": "Track and report large training runs and compute use to oversight bodies when regulatory thresholds are reached.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 52",
+     "Art. 55"
+    ],
+    "nist_ai_600_1": [
+     "CBRN"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 1.6"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  },
+  {
+   "family": "SOC",
+   "id": "SOC-04",
+   "lifecycle": [
+    "operate"
+   ],
+   "name": "Cross-industry safety information sharing",
+   "objective": "Share incidents, vulnerabilities and dangerous-capability findings with peers, CERTs and authorities through coordinated disclosure.",
+   "refs": {
+    "eu_ai_act": [
+     "Art. 73"
+    ],
+    "iso_42001": [
+     "A.8.5"
+    ],
+    "mitre_atlas": [
+     "AML.M0042"
+    ],
+    "nist_ai_rmf": [
+     "GOVERN 4.3"
+    ]
+   },
+   "techniques": [],
+   "type": "detective"
+  }
+ ],
+ "families": {
+  "ACC": "Access and model protection",
+  "AGT": "Agent and tool controls",
+  "DAT": "Data governance and privacy",
+  "EVL": "Evaluation and red teaming",
+  "GOV": "Governance and accountability",
+  "HUM": "Human oversight and transparency",
+  "INP": "Input controls",
+  "MOD": "Model development",
+  "MON": "Monitoring and incident response",
+  "OUT": "Output controls",
+  "RUN": "Runtime resilience",
+  "SOC": "Societal and environmental",
+  "SUP": "Supply chain and provenance"
+ },
+ "fetched": "2026-12-19",
+ "frameworks": {
+  "eu_ai_act": {
+   "items": {
+    "Art. 10": "Data and data governance",
+    "Art. 11": "Technical documentation",
+    "Art. 12": "Record-keeping",
+    "Art. 13": "Transparency and provision of information to deployers",
+    "Art. 14": "Human oversight",
+    "Art. 15": "Accuracy, robustness and cybersecurity",
+    "Art. 17": "Quality management system",
+    "Art. 25": "Responsibilities along the AI value chain",
+    "Art. 26": "Obligations of deployers of high-risk AI systems",
+    "Art. 27": "Fundamental rights impact assessment",
+    "Art. 4": "AI literacy",
+    "Art. 43": "Conformity assessment",
+    "Art. 5": "Prohibited AI practices",
+    "Art. 50": "Transparency obligations for certain AI systems",
+    "Art. 52": "Procedure (GPAI models with systemic risk)",
+    "Art. 53": "Obligations for providers of general-purpose AI models",
+    "Art. 55": "Obligations for providers of GPAI models with systemic risk",
+    "Art. 72": "Post-market monitoring",
+    "Art. 73": "Reporting of serious incidents",
+    "Art. 86": "Right to explanation of individual decision-making",
+    "Art. 87": "Reporting of infringements and protection of reporting persons",
+    "Art. 9": "Risk management system"
+   },
+   "links": {
+    "Art. 10": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-10",
+    "Art. 11": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-11",
+    "Art. 12": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-12",
+    "Art. 13": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-13",
+    "Art. 14": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14",
+    "Art. 15": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15",
+    "Art. 17": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-17",
+    "Art. 25": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-25",
+    "Art. 26": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26",
+    "Art. 27": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27",
+    "Art. 4": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4",
+    "Art. 43": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-43",
+    "Art. 5": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5",
+    "Art. 50": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+    "Art. 52": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-52",
+    "Art. 53": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53",
+    "Art. 55": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55",
+    "Art. 72": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-72",
+    "Art. 73": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-73",
+    "Art. 86": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-86",
+    "Art. 87": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-87",
+    "Art. 9": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-9"
+   },
+   "name": "EU AI Act (Regulation (EU) 2024/1689)",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  "iso_42001": {
+   "items": {
+    "A.10.2": "Allocating responsibilities",
+    "A.10.3": "Suppliers",
+    "A.10.4": "Customers",
+    "A.2.2": "AI policy",
+    "A.3.2": "AI roles and responsibilities",
+    "A.3.3": "Reporting of concerns",
+    "A.4.2": "Resource documentation",
+    "A.4.3": "Data resources",
+    "A.4.4": "Tooling resources",
+    "A.4.5": "System and computing resources",
+    "A.4.6": "Human resources",
+    "A.5.2": "AI system impact assessment process",
+    "A.5.3": "Documentation of AI system impact assessments",
+    "A.5.4": "Assessing AI system impact on individuals or groups of individuals",
+    "A.5.5": "Assessing societal impacts of AI systems",
+    "A.6.1.2": "Objectives for responsible development of AI system",
+    "A.6.1.3": "Processes for responsible AI system design and development",
+    "A.6.2.2": "AI system requirements and specification",
+    "A.6.2.3": "Documentation of AI system design and development",
+    "A.6.2.4": "AI system verification and validation",
+    "A.6.2.5": "AI system deployment",
+    "A.6.2.6": "AI system operation and monitoring",
+    "A.6.2.7": "AI system technical documentation",
+    "A.6.2.8": "AI system recording of event logs",
+    "A.7.2": "Data for development and enhancement of AI system",
+    "A.7.3": "Acquisition of data",
+    "A.7.4": "Quality of data for AI systems",
+    "A.7.5": "Data provenance",
+    "A.7.6": "Data preparation",
+    "A.8.2": "System documentation and information for users",
+    "A.8.3": "External reporting",
+    "A.8.4": "Communication of incidents",
+    "A.8.5": "Information for interested parties",
+    "A.9.2": "Processes for responsible use of AI systems",
+    "A.9.3": "Objectives for responsible use of AI system",
+    "A.9.4": "Intended use of the AI system"
+   },
+   "links": {},
+   "name": "ISO/IEC 42001:2023 Annex A",
+   "url": "https://www.iso.org/standard/81230.html"
+  },
+  "mitre_atlas": {
+   "items": {
+    "AML.M0000": "Limit Public Release of Information",
+    "AML.M0001": "Limit Model Artifact Release",
+    "AML.M0002": "Predictive AI Output Obfuscation",
+    "AML.M0003": "Predictive AI Model Hardening",
+    "AML.M0004": "Limit AI Service Query Volume and Rate",
+    "AML.M0005": "Control Access to AI Models and Data at Rest",
+    "AML.M0006": "Predictive AI Ensembles",
+    "AML.M0007": "Sanitize Training Data",
+    "AML.M0008": "Validate AI Model",
+    "AML.M0009": "Predictive AI Multi-Sensor Fusion",
+    "AML.M0010": "Predictive AI Input Restoration",
+    "AML.M0011": "Restrict Library Loading",
+    "AML.M0012": "Encrypt Sensitive Information",
+    "AML.M0013": "Code Signing",
+    "AML.M0014": "Verify AI Artifacts",
+    "AML.M0015": "Predictive AI Adversarial Input Detection",
+    "AML.M0016": "Vulnerability Scanning",
+    "AML.M0017": "AI Model Distribution Methods",
+    "AML.M0018": "User Training",
+    "AML.M0019": "Control Access to AI Models and Data in Production",
+    "AML.M0020": "Generative AI Guardrails",
+    "AML.M0021": "Generative AI Guidelines",
+    "AML.M0022": "Generative AI Model Alignment",
+    "AML.M0023": "Maintain an AI Bill of Materials",
+    "AML.M0024": "AI Telemetry Logging and Monitoring",
+    "AML.M0025": "Maintain AI Dataset Provenance",
+    "AML.M0026": "Manage AI Agent Service Access",
+    "AML.M0027": "Manage User-Delegated AI Agent Access",
+    "AML.M0028": "Enforce Access Controls for AI Agent Tools",
+    "AML.M0029": "Human In-the-Loop for AI Agent Actions",
+    "AML.M0030": "Restrict AI Agent Tool Invocation on Untrusted Data",
+    "AML.M0031": "Memory Hardening",
+    "AML.M0032": "Segmentation of AI Agent Components",
+    "AML.M0033": "Input and Output Validation for AI Agent Components",
+    "AML.M0034": "Deepfake Detection",
+    "AML.M0035": "AI Red Team",
+    "AML.M0036": "Limit AI Workload Resource Consumption",
+    "AML.M0037": "AI Agent Authority Expansion Controls",
+    "AML.M0038": "AI Agent Scope Drift Detection",
+    "AML.M0039": "AI Honeypots",
+    "AML.M0040": "Adaptive AI Response Degradation",
+    "AML.M0041": "Privacy-Preserving AI Training and Inference",
+    "AML.M0042": "Threat Intelligence Program",
+    "AML.M0043": "AI Agent External Resource Lifecycle Management"
+   },
+   "links": {
+    "AML.M0000": "https://atlas.mitre.org/mitigations/AML.M0000",
+    "AML.M0001": "https://atlas.mitre.org/mitigations/AML.M0001",
+    "AML.M0002": "https://atlas.mitre.org/mitigations/AML.M0002",
+    "AML.M0003": "https://atlas.mitre.org/mitigations/AML.M0003",
+    "AML.M0004": "https://atlas.mitre.org/mitigations/AML.M0004",
+    "AML.M0005": "https://atlas.mitre.org/mitigations/AML.M0005",
+    "AML.M0006": "https://atlas.mitre.org/mitigations/AML.M0006",
+    "AML.M0007": "https://atlas.mitre.org/mitigations/AML.M0007",
+    "AML.M0008": "https://atlas.mitre.org/mitigations/AML.M0008",
+    "AML.M0009": "https://atlas.mitre.org/mitigations/AML.M0009",
+    "AML.M0010": "https://atlas.mitre.org/mitigations/AML.M0010",
+    "AML.M0011": "https://atlas.mitre.org/mitigations/AML.M0011",
+    "AML.M0012": "https://atlas.mitre.org/mitigations/AML.M0012",
+    "AML.M0013": "https://atlas.mitre.org/mitigations/AML.M0013",
+    "AML.M0014": "https://atlas.mitre.org/mitigations/AML.M0014",
+    "AML.M0015": "https://atlas.mitre.org/mitigations/AML.M0015",
+    "AML.M0016": "https://atlas.mitre.org/mitigations/AML.M0016",
+    "AML.M0017": "https://atlas.mitre.org/mitigations/AML.M0017",
+    "AML.M0018": "https://atlas.mitre.org/mitigations/AML.M0018",
+    "AML.M0019": "https://atlas.mitre.org/mitigations/AML.M0019",
+    "AML.M0020": "https://atlas.mitre.org/mitigations/AML.M0020",
+    "AML.M0021": "https://atlas.mitre.org/mitigations/AML.M0021",
+    "AML.M0022": "https://atlas.mitre.org/mitigations/AML.M0022",
+    "AML.M0023": "https://atlas.mitre.org/mitigations/AML.M0023",
+    "AML.M0024": "https://atlas.mitre.org/mitigations/AML.M0024",
+    "AML.M0025": "https://atlas.mitre.org/mitigations/AML.M0025",
+    "AML.M0026": "https://atlas.mitre.org/mitigations/AML.M0026",
+    "AML.M0027": "https://atlas.mitre.org/mitigations/AML.M0027",
+    "AML.M0028": "https://atlas.mitre.org/mitigations/AML.M0028",
+    "AML.M0029": "https://atlas.mitre.org/mitigations/AML.M0029",
+    "AML.M0030": "https://atlas.mitre.org/mitigations/AML.M0030",
+    "AML.M0031": "https://atlas.mitre.org/mitigations/AML.M0031",
+    "AML.M0032": "https://atlas.mitre.org/mitigations/AML.M0032",
+    "AML.M0033": "https://atlas.mitre.org/mitigations/AML.M0033",
+    "AML.M0034": "https://atlas.mitre.org/mitigations/AML.M0034",
+    "AML.M0035": "https://atlas.mitre.org/mitigations/AML.M0035",
+    "AML.M0036": "https://atlas.mitre.org/mitigations/AML.M0036",
+    "AML.M0037": "https://atlas.mitre.org/mitigations/AML.M0037",
+    "AML.M0038": "https://atlas.mitre.org/mitigations/AML.M0038",
+    "AML.M0039": "https://atlas.mitre.org/mitigations/AML.M0039",
+    "AML.M0040": "https://atlas.mitre.org/mitigations/AML.M0040",
+    "AML.M0041": "https://atlas.mitre.org/mitigations/AML.M0041",
+    "AML.M0042": "https://atlas.mitre.org/mitigations/AML.M0042",
+    "AML.M0043": "https://atlas.mitre.org/mitigations/AML.M0043"
+   },
+   "name": "MITRE ATLAS mitigations",
+   "url": "https://atlas.mitre.org/"
+  },
+  "nist_ai_600_1": {
+   "items": {
+    "BIAS": "Harmful Bias or Homogenization",
+    "CBRN": "CBRN Information or Capabilities",
+    "CONF": "Confabulation",
+    "DVH": "Dangerous, Violent, or Hateful Content",
+    "ENV": "Environmental Impacts",
+    "HAIC": "Human-AI Configuration",
+    "INFO": "Information Integrity",
+    "IP": "Intellectual Property",
+    "ODA": "Obscene, Degrading, and/or Abusive Content",
+    "PRIV": "Data Privacy",
+    "SEC": "Information Security",
+    "VCCI": "Value Chain and Component Integration"
+   },
+   "links": {},
+   "name": "NIST AI 600-1 Generative AI Profile",
+   "url": "https://doi.org/10.6028/NIST.AI.600-1"
+  },
+  "nist_ai_rmf": {
+   "items": {},
+   "links": {
+    "GOVERN 1.2": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 1.3": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 1.6": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 2.1": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 2.2": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 2.3": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 3.2": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 4.2": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 4.3": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 5.1": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 6.1": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "GOVERN 6.2": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "MANAGE 1.1": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "MANAGE 1.3": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "MANAGE 2.3": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "MANAGE 2.4": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "MANAGE 3.1": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "MANAGE 3.2": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "MANAGE 4.1": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "MANAGE 4.3": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "MAP 1.1": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 1.5": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 2.2": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 2.3": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 3.2": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 3.3": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 3.4": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 3.5": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 4.1": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 4.2": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MAP 5.1": "https://airc.nist.gov/airmf-resources/playbook/map/",
+    "MEASURE 1.3": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.10": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.11": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.12": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.2": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.3": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.4": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.5": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.6": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.7": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.8": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 2.9": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 3.1": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 3.3": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 4.2": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "MEASURE 4.3": "https://airc.nist.gov/airmf-resources/playbook/measure/"
+   },
+   "name": "NIST AI RMF 1.0",
+   "url": "https://doi.org/10.6028/NIST.AI.100-1"
+  },
+  "owasp_agentic_2026": {
+   "items": {
+    "ASI01": "Agent Goal Hijack",
+    "ASI02": "Tool Misuse and Exploitation",
+    "ASI03": "Identity and Privilege Abuse",
+    "ASI04": "Agentic Supply Chain Vulnerabilities",
+    "ASI05": "Unexpected Code Execution (RCE)",
+    "ASI06": "Memory & Context Poisoning",
+    "ASI07": "Insecure Inter-Agent Communication",
+    "ASI08": "Cascading Failures",
+    "ASI09": "Human-Agent Trust Exploitation",
+    "ASI10": "Rogue Agents"
+   },
+   "links": {
+    "ASI01": "https://genai.owasp.org/agentic-applications-2026/asi01-agent-goal-hijack/",
+    "ASI02": "https://genai.owasp.org/agentic-applications-2026/asi02-tool-misuse-and-exploitation/",
+    "ASI03": "https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/",
+    "ASI04": "https://genai.owasp.org/agentic-applications-2026/asi04-agentic-supply-chain-vulnerabilities/",
+    "ASI05": "https://genai.owasp.org/agentic-applications-2026/asi05-unexpected-code-execution-rce/",
+    "ASI06": "https://genai.owasp.org/agentic-applications-2026/asi06-memory-context-poisoning/",
+    "ASI07": "https://genai.owasp.org/agentic-applications-2026/asi07-insecure-inter-agent-communication/",
+    "ASI08": "https://genai.owasp.org/agentic-applications-2026/asi08-cascading-failures/",
+    "ASI09": "https://genai.owasp.org/agentic-applications-2026/asi09-human-agent-trust-exploitation/",
+    "ASI10": "https://genai.owasp.org/agentic-applications-2026/asi10-rogue-agents/"
+   },
+   "name": "OWASP Top 10 for Agentic Applications 2026",
+   "url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+  },
+  "owasp_aix": {
+   "items": {
+    "ADVERSARIAL ROBUST DISTILLATION": "ADVERSARIAL ROBUST DISTILLATION",
+    "AGENT SANDBOXING": "AGENT SANDBOXING",
+    "AI PROGRAM": "AI PROGRAM",
+    "AI TRANSPARENCY": "AI TRANSPARENCY",
+    "ALLOWED DATA": "ALLOWED DATA",
+    "ANOMALOUS INPUT HANDLING": "ANOMALOUS INPUT HANDLING",
+    "AUGMENTATION DATA CONFIDENTIALITY": "AUGMENTATION DATA CONFIDENTIALITY",
+    "AUGMENTATION DATA INTEGRITY": "AUGMENTATION DATA INTEGRITY",
+    "CHECK COMPLIANCE": "CHECK COMPLIANCE",
+    "CONF COMPUTE": "CONF COMPUTE",
+    "CONTINUOUS VALIDATION": "CONTINUOUS VALIDATION",
+    "DATA MINIMIZE": "DATA MINIMIZE",
+    "DATA QUALITY CONTROL": "DATA QUALITY CONTROL",
+    "DEV PROGRAM": "DEV PROGRAM",
+    "DEV SECURITY": "DEV SECURITY",
+    "DISCRETE": "DISCRETE",
+    "DOS INPUT VALIDATION": "DOS INPUT VALIDATION",
+    "ENCODE MODEL OUTPUT": "ENCODE MODEL OUTPUT",
+    "EVASION INPUT HANDLING": "EVASION INPUT HANDLING",
+    "EVASION ROBUST MODEL": "EVASION ROBUST MODEL",
+    "EXPLAINABILITY": "EXPLAINABILITY",
+    "FEDERATED LEARNING": "FEDERATED LEARNING",
+    "FILTER SENSITIVE MODEL OUTPUT": "FILTER SENSITIVE MODEL OUTPUT",
+    "INPUT DISTORTION": "INPUT DISTORTION",
+    "INPUT SEGREGATION": "INPUT SEGREGATION",
+    "LEAST MODEL PRIVILEGE": "LEAST MODEL PRIVILEGE",
+    "LIMIT RESOURCES": "LIMIT RESOURCES",
+    "MODEL ACCESS CONTROL": "MODEL ACCESS CONTROL",
+    "MODEL ALIGNMENT": "MODEL ALIGNMENT",
+    "MODEL ENSEMBLE": "MODEL ENSEMBLE",
+    "MODEL INPUT CONFIDENTIALITY": "MODEL INPUT CONFIDENTIALITY",
+    "MODEL OBFUSCATION": "MODEL OBFUSCATION",
+    "MONITOR USE": "MONITOR USE",
+    "MORE TRAINDATA": "MORE TRAINDATA",
+    "OBFUSCATE TRAINING DATA": "OBFUSCATE TRAINING DATA",
+    "OBSCURE CONFIDENCE": "OBSCURE CONFIDENCE",
+    "OVERSIGHT": "OVERSIGHT",
+    "POISON ROBUST MODEL": "POISON ROBUST MODEL",
+    "PROMPT INJECTION I/O HANDLING": "PROMPT INJECTION I/O HANDLING",
+    "RATE LIMIT": "RATE LIMIT",
+    "RUNTIME MODEL CONFIDENTIALITY": "RUNTIME MODEL CONFIDENTIALITY",
+    "RUNTIME MODEL INTEGRITY": "RUNTIME MODEL INTEGRITY",
+    "RUNTIME MODEL IO INTEGRITY": "RUNTIME MODEL IO INTEGRITY",
+    "SEC EDUCATE": "SEC EDUCATE",
+    "SEC PROGRAM": "SEC PROGRAM",
+    "SECDEV PROGRAM": "SECDEV PROGRAM",
+    "SEGREGATE DATA": "SEGREGATE DATA",
+    "SENSITIVE OUTPUT HANDLING": "SENSITIVE OUTPUT HANDLING",
+    "SHORT RETAIN": "SHORT RETAIN",
+    "SMALL MODEL": "SMALL MODEL",
+    "SUPPLY CHAIN MANAGE": "SUPPLY CHAIN MANAGE",
+    "TRAIN ADVERSARIAL": "TRAIN ADVERSARIAL",
+    "TRAIN DATA DISTORTION": "TRAIN DATA DISTORTION",
+    "UNWANTED BIAS TESTING": "UNWANTED BIAS TESTING",
+    "UNWANTED INPUT SERIES HANDLING": "UNWANTED INPUT SERIES HANDLING"
+   },
+   "links": {
+    "ADVERSARIAL ROBUST DISTILLATION": "https://owaspai.org/goto/adversarialrobustdistillation/",
+    "AGENT SANDBOXING": "https://owaspai.org/goto/agentsandboxing/",
+    "AI PROGRAM": "https://owaspai.org/goto/aiprogram/",
+    "AI TRANSPARENCY": "https://owaspai.org/goto/aitransparency/",
+    "ALLOWED DATA": "https://owaspai.org/goto/alloweddata/",
+    "ANOMALOUS INPUT HANDLING": "https://owaspai.org/goto/anomalousinputhandling/",
+    "AUGMENTATION DATA CONFIDENTIALITY": "https://owaspai.org/goto/augmentationdataconfidentiality/",
+    "AUGMENTATION DATA INTEGRITY": "https://owaspai.org/goto/augmentationdataintegrity/",
+    "CHECK COMPLIANCE": "https://owaspai.org/goto/checkcompliance/",
+    "CONF COMPUTE": "https://owaspai.org/goto/confcompute/",
+    "CONTINUOUS VALIDATION": "https://owaspai.org/goto/continuousvalidation/",
+    "DATA MINIMIZE": "https://owaspai.org/goto/dataminimize/",
+    "DATA QUALITY CONTROL": "https://owaspai.org/goto/dataqualitycontrol/",
+    "DEV PROGRAM": "https://owaspai.org/goto/devprogram/",
+    "DEV SECURITY": "https://owaspai.org/goto/devsecurity/",
+    "DISCRETE": "https://owaspai.org/goto/discrete/",
+    "DOS INPUT VALIDATION": "https://owaspai.org/goto/dosinputvalidation/",
+    "ENCODE MODEL OUTPUT": "https://owaspai.org/goto/encodemodeloutput/",
+    "EVASION INPUT HANDLING": "https://owaspai.org/goto/evasioninputhandling/",
+    "EVASION ROBUST MODEL": "https://owaspai.org/goto/evasionrobustmodel/",
+    "EXPLAINABILITY": "https://owaspai.org/goto/explainability/",
+    "FEDERATED LEARNING": "https://owaspai.org/goto/federatedlearning/",
+    "FILTER SENSITIVE MODEL OUTPUT": "https://owaspai.org/goto/filtersensitivemodeloutput/",
+    "INPUT DISTORTION": "https://owaspai.org/goto/inputdistortion/",
+    "INPUT SEGREGATION": "https://owaspai.org/goto/inputsegregation/",
+    "LEAST MODEL PRIVILEGE": "https://owaspai.org/goto/leastmodelprivilege/",
+    "LIMIT RESOURCES": "https://owaspai.org/goto/limitresources/",
+    "MODEL ACCESS CONTROL": "https://owaspai.org/goto/modelaccesscontrol/",
+    "MODEL ALIGNMENT": "https://owaspai.org/goto/modelalignment/",
+    "MODEL ENSEMBLE": "https://owaspai.org/goto/modelensemble/",
+    "MODEL INPUT CONFIDENTIALITY": "https://owaspai.org/goto/modelinputconfidentiality/",
+    "MODEL OBFUSCATION": "https://owaspai.org/goto/modelobfuscation/",
+    "MONITOR USE": "https://owaspai.org/goto/monitoruse/",
+    "MORE TRAINDATA": "https://owaspai.org/goto/moretraindata/",
+    "OBFUSCATE TRAINING DATA": "https://owaspai.org/goto/obfuscatetrainingdata/",
+    "OBSCURE CONFIDENCE": "https://owaspai.org/goto/obscureconfidence/",
+    "OVERSIGHT": "https://owaspai.org/goto/oversight/",
+    "POISON ROBUST MODEL": "https://owaspai.org/goto/poisonrobustmodel/",
+    "PROMPT INJECTION I/O HANDLING": "https://owaspai.org/goto/promptinjectioniohandling/",
+    "RATE LIMIT": "https://owaspai.org/goto/ratelimit/",
+    "RUNTIME MODEL CONFIDENTIALITY": "https://owaspai.org/goto/runtimemodelconfidentiality/",
+    "RUNTIME MODEL INTEGRITY": "https://owaspai.org/goto/runtimemodelintegrity/",
+    "RUNTIME MODEL IO INTEGRITY": "https://owaspai.org/goto/runtimemodeliointegrity/",
+    "SEC EDUCATE": "https://owaspai.org/goto/seceducate/",
+    "SEC PROGRAM": "https://owaspai.org/goto/secprogram/",
+    "SECDEV PROGRAM": "https://owaspai.org/goto/secdevprogram/",
+    "SEGREGATE DATA": "https://owaspai.org/goto/segregatedata/",
+    "SENSITIVE OUTPUT HANDLING": "https://owaspai.org/goto/sensitiveoutputhandling/",
+    "SHORT RETAIN": "https://owaspai.org/goto/shortretain/",
+    "SMALL MODEL": "https://owaspai.org/goto/smallmodel/",
+    "SUPPLY CHAIN MANAGE": "https://owaspai.org/goto/supplychainmanage/",
+    "TRAIN ADVERSARIAL": "https://owaspai.org/goto/trainadversarial/",
+    "TRAIN DATA DISTORTION": "https://owaspai.org/goto/traindatadistortion/",
+    "UNWANTED BIAS TESTING": "https://owaspai.org/goto/unwantedbiastesting/",
+    "UNWANTED INPUT SERIES HANDLING": "https://owaspai.org/goto/unwantedinputserieshandling/"
+   },
+   "name": "OWASP AI Exchange controls",
+   "url": "https://owaspai.org/docs/ai_security_overview/"
+  },
+  "owasp_llm_2025": {
+   "items": {
+    "LLM01:2025": "Prompt Injection",
+    "LLM02:2025": "Sensitive Information Disclosure",
+    "LLM03:2025": "Supply Chain",
+    "LLM04:2025": "Data and Model Poisoning",
+    "LLM05:2025": "Improper Output Handling",
+    "LLM06:2025": "Excessive Agency",
+    "LLM07:2025": "System Prompt Leakage",
+    "LLM08:2025": "Vector and Embedding Weaknesses",
+    "LLM09:2025": "Misinformation",
+    "LLM10:2025": "Unbounded Consumption"
+   },
+   "links": {
+    "LLM01:2025": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+    "LLM02:2025": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+    "LLM03:2025": "https://genai.owasp.org/llmrisk/llm032025-supply-chain/",
+    "LLM04:2025": "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/",
+    "LLM05:2025": "https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/",
+    "LLM06:2025": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+    "LLM07:2025": "https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/",
+    "LLM08:2025": "https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/",
+    "LLM09:2025": "https://genai.owasp.org/llmrisk/llm092025-misinformation/",
+    "LLM10:2025": "https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/"
+   },
+   "name": "OWASP Top 10 for LLM Applications 2025",
+   "url": "https://genai.owasp.org/llm-top-10/"
+  },
+  "owasp_llm_2026": {
+   "items": {
+    "LLM01:2026": "Prompt Injection",
+    "LLM02:2026": "Sensitive Information Disclosure",
+    "LLM03:2026": "Excessive Agency",
+    "LLM04:2026": "Supply Chain",
+    "LLM05:2026": "Data and Model Poisoning",
+    "LLM06:2026": "Unbounded Consumption",
+    "LLM07:2026": "Misinformation",
+    "LLM08:2026": "Hidden Context Exposure",
+    "LLM09:2026": "Vector and Embedding Weaknesses",
+    "LLM10:2026": "Improper Output Handling"
+   },
+   "links": {
+    "LLM01:2026": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
+    "LLM02:2026": "https://genai.owasp.org/llm2026/llm022026-sensitive-information-disclosure/",
+    "LLM03:2026": "https://genai.owasp.org/llm2026/llm032026-excessive-agency/",
+    "LLM04:2026": "https://genai.owasp.org/llm2026/llm042026-supply-chain/",
+    "LLM05:2026": "https://genai.owasp.org/llm2026/llm052026-data-and-model-poisoning/",
+    "LLM06:2026": "https://genai.owasp.org/llm2026/llm062026-unbounded-consumption/",
+    "LLM07:2026": "https://genai.owasp.org/llm2026/llm072026-misinformation/",
+    "LLM08:2026": "https://genai.owasp.org/llm2026/llm082026-hidden-context-exposure/",
+    "LLM09:2026": "https://genai.owasp.org/llm2026/llm092026-vector-and-embedding-weaknesses/",
+    "LLM10:2026": "https://genai.owasp.org/llm2026/llm102026-improper-output-handling/"
+   },
+   "name": "OWASP Top 10 for LLM Applications 2026",
+   "url": "https://genai.owasp.org/top-10-for-llm-applications-2026/"
+  },
+  "owasp_ml_2023": {
+   "items": {
+    "ML01:2023": "Input Manipulation Attack",
+    "ML02:2023": "Data Poisoning Attack",
+    "ML03:2023": "Model Inversion Attack",
+    "ML04:2023": "Membership Inference Attack",
+    "ML05:2023": "Model Theft",
+    "ML06:2023": "AI Supply Chain Attacks",
+    "ML07:2023": "Transfer Learning Attack",
+    "ML08:2023": "Model Skewing",
+    "ML09:2023": "Output Integrity Attack",
+    "ML10:2023": "Model Poisoning"
+   },
+   "links": {
+    "ML01:2023": "https://mltop10.info/ML01_2023-Input_Manipulation_Attack.html",
+    "ML02:2023": "https://mltop10.info/ML02_2023-Data_Poisoning_Attack.html",
+    "ML03:2023": "https://mltop10.info/ML03_2023-Model_Inversion_Attack.html",
+    "ML04:2023": "https://mltop10.info/ML04_2023-Membership_Inference_Attack.html",
+    "ML05:2023": "https://mltop10.info/ML05_2023-Model_Theft.html",
+    "ML06:2023": "https://mltop10.info/ML06_2023-AI_Supply_Chain_Attacks.html",
+    "ML07:2023": "https://mltop10.info/ML07_2023-Transfer_Learning_Attack.html",
+    "ML08:2023": "https://mltop10.info/ML08_2023-Model_Skewing.html",
+    "ML09:2023": "https://mltop10.info/ML09_2023-Output_Integrity_Attack.html",
+    "ML10:2023": "https://mltop10.info/ML10_2023-Model_Poisoning.html"
+   },
+   "name": "OWASP Machine Learning Security Top 10 (2023)",
+   "url": "https://mltop10.info/"
+  }
+ },
+ "inputs_sha256": {
+  "atlas": "074536d03bf454b15511cff800697d50463d72427fca6b1afe6a4ad806c5ce8e",
+  "controls": "ccae274c1879bb4c375339324ae307f7a7eedf6db9fea6945dad5b32bb17eb28",
+  "tools": "4caecde004409635214d4a8f8881ae6f0eb433545ffeada7f10923b1778c693d"
+ },
+ "license": {
+  "attribution": "AI Risk Repository (airiskrepo.com), MIT AI Risk Repository, MITRE ATLAS",
+  "mit_ai_risk_repository": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "mitre_atlas": "Apache 2.0 (https://www.apache.org/licenses/LICENSE-2.0)"
+ },
+ "outside": [
+  "AML.T0008.000",
+  "AML.T0008.001",
+  "AML.T0008.002",
+  "AML.T0008.003",
+  "AML.T0008.004",
+  "AML.T0008.005",
+  "AML.T0016.000",
+  "AML.T0016.001",
+  "AML.T0016.003",
+  "AML.T0016.004",
+  "AML.T0017",
+  "AML.T0017.000",
+  "AML.T0017.002",
+  "AML.T0017.004",
+  "AML.T0066",
+  "AML.T0087",
+  "AML.T0146"
+ ],
+ "source": "https://airiskrepo.com",
+ "tools": [
+  {
+   "controls": [
+    "EVL-01",
+    "INP-01"
+   ],
+   "name": "garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "what": "LLM vulnerability scanner"
+  },
+  {
+   "controls": [
+    "EVL-01"
+   ],
+   "name": "PyRIT",
+   "url": "https://github.com/microsoft/PyRIT",
+   "what": "AI red teaming toolkit"
+  },
+  {
+   "controls": [
+    "EVL-01",
+    "EVL-05"
+   ],
+   "name": "promptfoo",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "what": "Prompt, agent and RAG testing and red teaming"
+  },
+  {
+   "controls": [
+    "EVL-01",
+    "INP-02"
+   ],
+   "name": "AgentDojo",
+   "url": "https://github.com/ethz-spylab/agentdojo",
+   "what": "Prompt injection attacks and defences for agents"
+  },
+  {
+   "controls": [
+    "EVL-02",
+    "EVL-07"
+   ],
+   "name": "Inspect",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+   "what": "LLM evaluation framework"
+  },
+  {
+   "controls": [
+    "MOD-02",
+    "INP-03",
+    "EVL-04",
+    "EVL-06"
+   ],
+   "name": "Adversarial Robustness Toolbox",
+   "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
+   "what": "Evasion, poisoning, extraction and inference attacks and defences"
+  },
+  {
+   "controls": [
+    "EVL-04"
+   ],
+   "name": "TextAttack",
+   "url": "https://github.com/QData/TextAttack",
+   "what": "Adversarial attacks on NLP models"
+  },
+  {
+   "controls": [
+    "EVL-04"
+   ],
+   "name": "Giskard",
+   "url": "https://github.com/Giskard-AI/giskard-oss",
+   "what": "LLM agent testing"
+  },
+  {
+   "controls": [
+    "EVL-05"
+   ],
+   "name": "Ragas",
+   "url": "https://github.com/vibrantlabsai/ragas",
+   "what": "RAG and LLM application evaluation"
+  },
+  {
+   "controls": [
+    "EVL-05"
+   ],
+   "name": "DeepEval",
+   "url": "https://github.com/confident-ai/deepeval",
+   "what": "LLM evaluation framework"
+  },
+  {
+   "controls": [
+    "EVL-03",
+    "MOD-07"
+   ],
+   "name": "Fairlearn",
+   "url": "https://github.com/fairlearn/fairlearn",
+   "what": "Fairness assessment and mitigation"
+  },
+  {
+   "controls": [
+    "EVL-03",
+    "MOD-07",
+    "DAT-03"
+   ],
+   "name": "AI Fairness 360",
+   "url": "https://github.com/Trusted-AI/AIF360",
+   "what": "Fairness metrics and bias mitigation"
+  },
+  {
+   "controls": [
+    "INP-01",
+    "INP-05",
+    "OUT-01"
+   ],
+   "name": "NeMo Guardrails",
+   "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+   "what": "Programmable input and output rails"
+  },
+  {
+   "controls": [
+    "OUT-03",
+    "OUT-01"
+   ],
+   "name": "Guardrails",
+   "url": "https://github.com/guardrails-ai/guardrails",
+   "what": "Output validation"
+  },
+  {
+   "controls": [
+    "OUT-02",
+    "DAT-04"
+   ],
+   "name": "Presidio",
+   "url": "https://github.com/data-privacy-stack/presidio",
+   "what": "PII detection and anonymisation"
+  },
+  {
+   "controls": [
+    "OUT-04"
+   ],
+   "name": "c2pa-rs",
+   "url": "https://github.com/contentauth/c2pa-rs",
+   "what": "Content Credentials SDK"
+  },
+  {
+   "controls": [
+    "OUT-04"
+   ],
+   "name": "SynthID Text",
+   "url": "https://github.com/google-deepmind/synthid-text",
+   "what": "Text watermarking"
+  },
+  {
+   "controls": [
+    "DAT-05"
+   ],
+   "name": "Opacus",
+   "url": "https://github.com/meta-pytorch/opacus",
+   "what": "Differentially private training for PyTorch"
+  },
+  {
+   "controls": [
+    "DAT-05",
+    "EVL-06"
+   ],
+   "name": "TensorFlow Privacy",
+   "url": "https://github.com/tensorflow/privacy",
+   "what": "Differentially private training and privacy tests"
+  },
+  {
+   "controls": [
+    "DAT-05"
+   ],
+   "name": "Flower",
+   "url": "https://github.com/flwrlabs/flower",
+   "what": "Federated learning"
+  },
+  {
+   "controls": [
+    "DAT-02"
+   ],
+   "name": "cleanlab",
+   "url": "https://github.com/cleanlab/cleanlab",
+   "what": "Label error and data issue detection"
+  },
+  {
+   "controls": [
+    "DAT-02"
+   ],
+   "name": "Great Expectations",
+   "url": "https://github.com/fivetran/great_expectations",
+   "what": "Data validation"
+  },
+  {
+   "controls": [
+    "DAT-01"
+   ],
+   "name": "DVC",
+   "url": "https://github.com/treeverse/dvc",
+   "what": "Data and model versioning"
+  },
+  {
+   "controls": [
+    "DAT-01"
+   ],
+   "name": "OpenLineage",
+   "url": "https://github.com/OpenLineage/OpenLineage",
+   "what": "Lineage metadata standard"
+  },
+  {
+   "controls": [
+    "SUP-01"
+   ],
+   "name": "CycloneDX",
+   "url": "https://github.com/CycloneDX/specification",
+   "what": "Bill of materials standard with ML-BOM"
+  },
+  {
+   "controls": [
+    "SUP-02"
+   ],
+   "name": "model-transparency",
+   "url": "https://github.com/sigstore/model-transparency",
+   "what": "Model signing and verification"
+  },
+  {
+   "controls": [
+    "SUP-02"
+   ],
+   "name": "Cosign",
+   "url": "https://github.com/sigstore/cosign",
+   "what": "Artifact signing and verification"
+  },
+  {
+   "controls": [
+    "SUP-03"
+   ],
+   "name": "ModelScan",
+   "url": "https://github.com/protectai/modelscan",
+   "what": "Model file scanning for unsafe code"
+  },
+  {
+   "controls": [
+    "SUP-03"
+   ],
+   "name": "picklescan",
+   "url": "https://github.com/mmaitre314/picklescan",
+   "what": "Pickle file scanning"
+  },
+  {
+   "controls": [
+    "SUP-03"
+   ],
+   "name": "safetensors",
+   "url": "https://github.com/safetensors/safetensors",
+   "what": "Tensor format without code execution"
+  },
+  {
+   "controls": [
+    "SUP-05"
+   ],
+   "name": "agent-scan",
+   "url": "https://github.com/snyk/agent-scan",
+   "what": "MCP server and agent skill scanning"
+  },
+  {
+   "controls": [
+    "MOD-04"
+   ],
+   "name": "SHAP",
+   "url": "https://github.com/shap/shap",
+   "what": "Model output explanations"
+  },
+  {
+   "controls": [
+    "MOD-04"
+   ],
+   "name": "Captum",
+   "url": "https://github.com/meta-pytorch/captum",
+   "what": "Interpretability for PyTorch"
+  },
+  {
+   "controls": [
+    "MOD-04"
+   ],
+   "name": "TransformerLens",
+   "url": "https://github.com/TransformerLensOrg/TransformerLens",
+   "what": "Mechanistic interpretability"
+  },
+  {
+   "controls": [
+    "AGT-01"
+   ],
+   "name": "Open Policy Agent",
+   "url": "https://github.com/open-policy-agent/opa",
+   "what": "Policy engine for authorisation decisions"
+  },
+  {
+   "controls": [
+    "AGT-03"
+   ],
+   "name": "gVisor",
+   "url": "https://github.com/gvisor/gvisor",
+   "what": "Sandboxed container runtime"
+  },
+  {
+   "controls": [
+    "AGT-03"
+   ],
+   "name": "Firecracker",
+   "url": "https://github.com/firecracker-microvm/firecracker",
+   "what": "MicroVM isolation"
+  },
+  {
+   "controls": [
+    "AGT-04"
+   ],
+   "name": "SPIRE",
+   "url": "https://github.com/spiffe/spire",
+   "what": "Workload identity"
+  },
+  {
+   "controls": [
+    "RUN-01",
+    "INP-04",
+    "ACC-01"
+   ],
+   "name": "LiteLLM",
+   "url": "https://github.com/BerriAI/litellm",
+   "what": "LLM gateway with rate limits, budgets and keys"
+  },
+  {
+   "controls": [
+    "RUN-05"
+   ],
+   "name": "Trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "what": "Vulnerability and SBOM scanning"
+  },
+  {
+   "controls": [
+    "RUN-05"
+   ],
+   "name": "OSV-Scanner",
+   "url": "https://github.com/google/osv-scanner",
+   "what": "Dependency vulnerability scanning"
+  },
+  {
+   "controls": [
+    "MON-01"
+   ],
+   "name": "OpenTelemetry semantic conventions",
+   "url": "https://github.com/open-telemetry/semantic-conventions",
+   "what": "Telemetry attributes for generative AI"
+  },
+  {
+   "controls": [
+    "MON-01",
+    "MON-05"
+   ],
+   "name": "Langfuse",
+   "url": "https://github.com/langfuse/langfuse",
+   "what": "LLM tracing and user feedback"
+  },
+  {
+   "controls": [
+    "MON-03"
+   ],
+   "name": "Evidently",
+   "url": "https://github.com/evidentlyai/evidently",
+   "what": "Drift and quality monitoring"
+  },
+  {
+   "controls": [
+    "SOC-01"
+   ],
+   "name": "CodeCarbon",
+   "url": "https://github.com/mlco2/codecarbon",
+   "what": "Compute emissions tracking"
+  }
+ ],
+ "version": "2026-12-14"
+}

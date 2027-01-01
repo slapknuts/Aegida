@@ -1,0 +1,23 @@
+# local settings and secrets: never in the repo
+local.conf
+*.key
+*.pem
+*.crt
+*.db
+*.db-*
+*.bak*
+agent.json
+android/signing/
+*.keystore
+*.apk
+windows/*.exe
+windows/*.syso
+*.log
+*.tgz
+*.tar.gz
+*.zip
+# build / runtime
+venv/
+__pycache__/
+.pytest_cache/
+.DS_Store

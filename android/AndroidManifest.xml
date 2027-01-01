@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Permissions, on purpose: no messages, calls, contacts, location, camera, microphone, files, accessibility or
+     notification access. Android enforces this: what isn't listed here, the app can't read. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.aegida.phone">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <!-- to see which installed apps came from outside an app store -->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <!-- to keep the check schedule after a restart -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <!-- to show the system's own "let it run in the background?" question -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+
+    <application android:label="Aegida" android:icon="@mipmap/ic_launcher" android:theme="@style/App"
+        android:allowBackup="false" android:fullBackupContent="false" android:dataExtractionRules="@xml/no_backup"
+        android:usesCleartextTraffic="false" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <!-- the setup link/QR from the console. It only fills in the setup screen; nothing connects without a tap -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="aegida" android:host="enroll"/>
+            </intent-filter>
+        </activity>
+        <service android:name=".SyncJob" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE"/>
+    </application>
+</manifest>

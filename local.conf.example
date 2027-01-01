@@ -1,0 +1,20 @@
+# Copy to local.conf (kept out of the repo) and fill in. Read by frontdoor/frontdoor.sh and demo/server-demo.sh.
+
+# Your tailnet's DNS name (Tailscale admin -> DNS), e.g. tail1234ab.ts.net
+TAILNET="example.ts.net"
+
+# Public apps behind the front door, one per line:
+#   name | its Tailscale sidecar container | app's port on 127.0.0.1 | front-door port | requests/min | writes/min
+#   [| public name]  optional 7th field: the site's public address is <public name>.<TAILNET> when it
+#   differs from name (name is also the log file, /var/log/caddy/<name>.log).
+# Every site the front door serves must be listed here: install stops rather than drop a site block it
+# finds in the live Caddyfile that isn't on this list.
+# Optional: stricter firewall checks (OWASP paranoia level 2) on these sites' login pages, space-separated names.
+# More false positives are possible on those pages, so start with one site and watch the Front door tab.
+FRONTDOOR_STRICT_LOGIN=""
+
+FRONTDOOR_APPS=(
+  "blog|blog-ts|8080|9443|300|30"
+  "aegida-demo|aegida-demo-ts|8775|9447|120|20"
+  "crm|crm-ts|8810|9448|300|30|customers"
+)
