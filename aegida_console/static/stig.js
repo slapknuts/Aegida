@@ -7,6 +7,8 @@ let STIG_ROWS = [], STIG_KEY = null;
 ["stig-host", "stig-can", "stig-sev", "stig-q"].forEach((id) => $(id).addEventListener("input", renderStigRows));
 $("stig-status").addEventListener("input", () => { STIG_KEY = null; renderStig(); });
 
+const stigStale = () => { STIG_KEY = null; };
+
 async function renderStig(force) {
   const live = AGENTS.filter((a) => !a.revoked);
   clear($("stig-hosts")).append(...live.map(stigCard));
@@ -16,7 +18,8 @@ async function renderStig(force) {
   sel.value = cur;
   // the list is long (each rule carries its script), so fetch it again only when a machine has reported since
   const key = JSON.stringify([$("stig-status").value, live.map((a) => [a.id, a.last_scan])]);
-  if (force || key !== STIG_KEY) {
+  const waiting = STIG_ROWS.some((f) => f.last_action && ["pending", "sent"].includes(f.last_action.status));
+  if (force || waiting || key !== STIG_KEY) {
     STIG_ROWS = await api(`/api/ui/findings?category=stig&status=${$("stig-status").value}`);
     STIG_KEY = key;
   }

@@ -299,6 +299,19 @@ def autofix_candidates(db) -> dict:
     return out
 
 
+def last_actions(db) -> dict:
+    """What happened to the newest approved action of each finding: its state, and the id that undoes it."""
+    out = {}
+    for c in db.q("SELECT agent_id, finding_id, status, created, updated, result FROM commands "
+                  "WHERE type='action' AND finding_id IS NOT NULL ORDER BY created"):
+        r = json.loads(c["result"]) if c["result"] else {}
+        res = r.get("result") if isinstance(r.get("result"), dict) else {}
+        out[(c["agent_id"], c["finding_id"])] = {"status": c["status"], "at": c["updated"] or c["created"],
+                                                 "message": r.get("message"), "qid": res.get("qid"), "rid": res.get("rid"),
+                                                 "edited": res.get("file") if res.get("backup") else None}
+    return out
+
+
 def run_autofix(app, agent_id: str) -> list[str]:
     enabled = set(app.db.get_setting("autofix_ids", []) or [])
     if not enabled:
@@ -662,6 +675,9 @@ def make_handler(app: App, gui: bool):
                 for r in rows:
                     for k in ("evidence", "action", "mitre"):
                         r[k] = json.loads(r[k]) if r[k] else None
+                last = last_actions(app.db)
+                for r in rows:
+                    r["last_action"] = last.get((r["agent_id"], r["id"]))
                 return self.send(200, rows)
             if path == "/api/ui/commands" and method == "GET":
                 rows = app.db.q("SELECT id,agent_id,type,finding_id,status,created,updated,result,payload "

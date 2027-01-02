@@ -47,8 +47,10 @@ def _emit(kind: str, key: str, target: str, cmdline: str, source: str,
         ev["target_sha256"] = sha256_file(Path(target))
     if extra:
         ev.update(extra)
+    # "python3" or "bash" alone doesn't say which program this is: several services share it
+    name, which = Path(target).name if target else key, (extra or {}).get("label") or (extra or {}).get("unit")
     return Finding(category="persistence", key=key,
-                   title=f"{kind}: {Path(target).name if target else key}",
+                   title=f"{kind}: {name}" + (f" ({which})" if target and which else ""),
                    severity=sev, confidence=conf, evidence=ev, mitre=mitre,
                    action=SuggestedAction("disable_persistence", target=source,
                                           platform_hint=hint, extra={"key": key}))
