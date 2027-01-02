@@ -77,6 +77,10 @@ class MoveDir(unittest.TestCase):
             r = subprocess.run(["bash", "-n", str(ROOT / s)], capture_output=True, text=True)
             self.assertEqual(r.returncode, 0, f"{s}: {r.stderr}")
 
+    def test_linux_service_allows_selinux_transitions(self):
+        unit = (ROOT / "install/install-linux.sh").read_text()
+        self.assertNotRegex(unit, r"(?m)^NoNewPrivileges=")   # broke package updates under enforcing SELinux
+
 
 class Fallbacks(unittest.TestCase):
     def test_env_prefers_new_name(self):

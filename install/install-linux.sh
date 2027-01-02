@@ -155,7 +155,8 @@ RestartSec=30
 Nice=10
 IOSchedulingClass=idle
 # The agent must see the real /tmp, /home and /etc to do its job, so no PrivateTmp/ProtectHome.
-NoNewPrivileges=yes
+# No NoNewPrivileges either: with SELinux enforcing, it stops everything the agent starts from switching to its own
+# SELinux domain. Package scripts then fail halfway through an update (exit status 127), and docker can't be run.
 
 [Install]
 WantedBy=multi-user.target
