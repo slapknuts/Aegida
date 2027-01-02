@@ -34,7 +34,7 @@ Settings of people who aren't signed in aren't loaded by Windows, so their start
 1. Update the console first: `sudo bash install/install-macos.sh --remote-agents`.
 2. Install Tailscale on the computer and sign in. In its tray menu, turn on **Preferences > Run unattended** so it stays
    connected when nobody is signed in.
-3. Copy `aegida-setup.exe` (from the [latest release](https://github.com/slapknuts/aegida/releases/latest)) to the computer (USB stick, or Tailscale's file sending) and open it.
+3. Copy `aegida-setup.exe` (from the [latest release](https://github.com/CECOX-79/Aegida/releases/latest)) to the computer (USB stick, or Tailscale's file sending) and open it.
    - **"Windows protected your PC"**: the file isn't signed with a paid certificate. Choose **More info > Run anyway**.
    - **Smart App Control blocked it**: there is no exception for one program. It has to be turned off under Windows
      Security > App & browser control > Smart App Control settings, which lowers protection for every program, and Aegida

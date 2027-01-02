@@ -21,7 +21,7 @@ doesn't ask for those permissions (`AndroidManifest.xml`). Only apps with a find
 ## Install (Samsung, One UI)
 
 1. Update the console first: `sudo bash install/install-macos.sh --remote-agents`.
-2. Copy `aegida-phone.apk` (from the [latest release](https://github.com/slapknuts/aegida/releases/latest)) to the phone (Tailscale's share menu, or a USB cable).
+2. Copy `aegida-phone.apk` (from the [latest release](https://github.com/CECOX-79/Aegida/releases/latest)) to the phone (Tailscale's share menu, or a USB cable).
 3. On the phone, turn off **Settings > Security and privacy > Auto Blocker**; it blocks apps from outside the stores.
 4. Open the file from **My Files**, allow My Files to install apps, tap **Install**.
 5. Turn Tailscale on. In the console, click **+ Add agent**; under **③ On an Android phone**, scan the QR code with the
