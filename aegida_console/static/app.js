@@ -308,7 +308,7 @@ const ACTION_TEXT = {
   apply_fix: (a) => `Apply the "${a.target}" fix on this host. The agent re-checks the system first and refuses if anything changed since you approved it. ` +
     ((a.extra || {}).reversible ? "Reversible from the Fixes tab." : "NOT reversible."),
   quarantine_file: (a) => `Move ${a.target} into quarantine and lock it (mode 000). Reversible from the Quarantine tab. Refuses if the file's SHA-256 no longer matches.`,
-  disable_persistence: (a) => `Stop and unload this ${a.platform_hint || ""} item and move its definition (${a.target}) into quarantine. Reversible.`,
+  disable_persistence: (a) => `Stop and unload this ${a.platform_hint || ""} item and move its definition (${a.target}) into quarantine. The program stops and won't start again until you restore it. To undo: Quarantine tab > Restore.`,
   kill_process: (a) => `Terminate pid ${a.target} (${a.expect_name}). Not reversible. Refuses if that PID now belongs to a different program.`,
 };
 
@@ -348,7 +348,9 @@ function openFinding(f) {
   b.append(el("h2", { text: "Evidence" }), el("pre", { text: JSON.stringify(ev, null, 2) }));
 
   const row = el("div", { class: "row" });
-  if (f.action && f.status === "open") {
+  const last = lastActionBox(f);
+  if (last) b.append(last.box);
+  if (f.action && f.status === "open" && !(last && last.waiting)) {
     const a = f.action;
     b.append(el("div", { class: "action-box" }, el("strong", { text: `Available action: ${a.type.replace(/_/g, " ")}` }),
       el("p", { class: "muted", text: (ACTION_TEXT[a.type] || (() => ""))(a) }),
@@ -360,6 +362,32 @@ function openFinding(f) {
   $("drawer").classList.remove("hidden");
 }
 $("d-close").addEventListener("click", () => $("drawer").classList.add("hidden"));
+
+// What became of the action already approved for this finding, with its undo. Without this an item that was just
+// approved looked untouched and only offered the same action again.
+function lastActionBox(f) {
+  const c = f.last_action;
+  if (!c) return null;
+  const host = AGENTS.find((x) => x.id === f.agent_id) || {}, box = el("div", { class: "action-box" });
+  const say = (head, text) => box.append(el("strong", { text: head }), el("p", { class: "muted", text }));
+  if (c.status === "pending" || c.status === "sent") {
+    say("Approved, not finished yet", `Approved ${ago(c.at)}. ${hostOf(f.agent_id)} picks it up, applies it and scans again before it reports back, which can take a few minutes.`);
+    return { box, waiting: true };
+  }
+  if (c.status !== "done") {
+    say("The last attempt didn't work", `${when(c.at)}: ${c.message || "no reason given"}`);
+    return { box };
+  }
+  const q = c.qid && (host.quarantine || []).find((x) => x.qid === c.qid);
+  const fx = c.rid && (host.fixes || []).find((x) => x.rid === c.rid);
+  if (q || (fx && fx.reversible)) {
+    say("Applied", `Done ${when(c.at)}.` + (q ? ` ${q.original_path} is in quarantine.` : ""));
+    box.append(el("button", { class: "ghost admin-only", onclick: () => (q ? restore(host, q) : revertFix(host, fx)), text: "Undo…" }));
+  } else if (c.qid || c.rid) say("Applied earlier", `Done ${when(c.at)}. ${fx ? "It can't be undone from here." : "It has been undone since."}`);
+  else if (c.edited) say("Applied", `Done ${when(c.at)}. The line in ${c.edited} now starts with "# disabled by aegida". To undo it, remove that comment on ${hostOf(f.agent_id)}.`);
+  else say("Applied", `Done ${when(c.at)}. There is nothing to undo from here.`);
+  return { box };
+}
 
 function planBlock(plan, reversible, risk) {
   const box = el("div", { class: "plan" });
@@ -376,6 +404,7 @@ async function approve(f) {
     el("div", { class: "k", text: "Host" }), el("div", { text: hostOf(f.agent_id) }),
     el("div", { class: "k", text: "Action" }), el("div", { text: a.type }),
     el("div", { class: "k", text: "Target" }), el("div", { class: "mono", text: a.target }),
+    ...(a.type === "disable_persistence" && f.evidence && f.evidence.cmdline ? [el("div", { class: "k", text: "Runs" }), el("div", { class: "mono", text: f.evidence.cmdline })] : []),
     ...(a.expect_sha256 ? [el("div", { class: "k", text: "Must match" }), el("div", { class: "mono", text: a.expect_sha256 })] : []),
     ...(a.expect_name ? [el("div", { class: "k", text: "Process name" }), el("div", { class: "mono", text: a.expect_name })] : [])),
     el("p", { text: (ACTION_TEXT[a.type] || (() => ""))(a) })];
@@ -386,6 +415,7 @@ async function approve(f) {
   try {
     await api("/api/ui/approve", { method: "POST", body: { agent_id: f.agent_id, finding_id: f.id, confirm: typed } });
     toast("Approved. The signed command is queued for the agent.");
+    if (typeof stigStale === "function") stigStale();
     $("drawer").classList.add("hidden"); refresh();
   } catch (e) { toast(e.message); }
 }
@@ -414,7 +444,7 @@ async function revertFix(a, fx) {
     body: [el("p", { text: "This puts back the settings recorded before the fix was applied:" }),
            fx.fix_id && fx.fix_id.startsWith("stig:") ? stigSaved(fx.before || {}) : el("pre", { text: JSON.stringify(fx.before || {}, null, 2) })] });
   if (!typed) return;
-  try { await api("/api/ui/revert-fix", { method: "POST", body: { agent_id: a.id, rid: fx.rid, confirm: typed } }); toast("Revert queued"); }
+  try { await api("/api/ui/revert-fix", { method: "POST", body: { agent_id: a.id, rid: fx.rid, confirm: typed } }); toast("Revert queued"); $("drawer").classList.add("hidden"); refresh(); }
   catch (e) { toast(e.message); }
 }
 
@@ -433,7 +463,7 @@ async function restore(a, q) {
   const typed = await confirmModal({ title: "Restore file?", word: "RESTORE", okText: "Restore",
     body: [el("p", { text: "This puts the file back where it was, with its original permissions:" }), el("pre", { text: q.original_path })] });
   if (!typed) return;
-  try { await api("/api/ui/restore", { method: "POST", body: { agent_id: a.id, qid: q.qid, confirm: typed } }); toast("Restore queued"); }
+  try { await api("/api/ui/restore", { method: "POST", body: { agent_id: a.id, qid: q.qid, confirm: typed } }); toast("Restore queued"); $("drawer").classList.add("hidden"); refresh(); }
   catch (e) { toast(e.message); }
 }
 

@@ -187,6 +187,13 @@ class Daemon:
             self.console.call("POST", "/api/agent/report", json.loads(p.read_text()))
             p.unlink()
 
+    def _rescan(self):
+        """After a change: show its effect. The change is already made, so a scan problem mustn't report it as failed."""
+        try:
+            self.report(*do_scan(self.sd, self.cfg))
+        except Exception as e:
+            print(f"scan after the change failed: {type(e).__name__}: {e}", file=sys.stderr)
+
     def handle(self, cmd: dict) -> tuple[bool, str, dict]:
         payload, sig = cmd.get("payload", {}), cmd.get("sig", "")
         ok, why = verify(self.cfg["sign_key"], payload, sig)
@@ -216,8 +223,7 @@ class Daemon:
                 return True, "baseline rebuilt", {}
             if t == "action":
                 res = self.engine.execute(payload["action"])
-                f, m = do_scan(self.sd, self.cfg)
-                self.report(f, m)
+                self._rescan()
                 msg = "action executed"
                 if payload["action"].get("type") == "apply_fix":
                     msg = "fix applied and verified" if res.get("verified") else \
@@ -226,8 +232,7 @@ class Daemon:
                 return True, msg, res
             if t == "restore":
                 res = self.engine.restore(payload["qid"])
-                f, m = do_scan(self.sd, self.cfg)
-                self.report(f, m)
+                self._rescan()
                 return True, "restored", res
             if t == "router_known":
                 import ipaddress
@@ -244,8 +249,7 @@ class Daemon:
                 return True, f"{mac} marked {'known' if payload.get('known', True) else 'unknown'}", {}
             if t == "revert_fix":
                 res = self.engine.revert_fix(payload["rid"])
-                f, m = do_scan(self.sd, self.cfg)
-                self.report(f, m)
+                self._rescan()
                 return True, f"reverted: {res.get('title')}", {"rid": res["rid"], "fix_id": res["fix_id"]}
             return False, f"unknown command {t}", {}
         except ActionError as e:
