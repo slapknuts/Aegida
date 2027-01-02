@@ -18,7 +18,7 @@ type a confirmation word. Every action except killing a process can be undone.
 
 ## Download
 
-Ready-to-install files are on the [latest release](https://github.com/slapknuts/aegida/releases/latest). Start with the Mac:
+Ready-to-install files are on the [latest release](https://github.com/CECOX-79/Aegida/releases/latest). Start with the Mac:
 it runs the console that the others report to.
 
 | For | File | How to install |
